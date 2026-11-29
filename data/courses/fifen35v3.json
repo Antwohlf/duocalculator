@@ -1,16 +1,16 @@
 {
   "meta": {
-    "key": "fifen35v2",
+    "key": "fifen35v3",
     "courseTitle": "English → Finnish",
-    "scrapedAt": "2026-11-22T10:45:13.404Z",
-    "sourceHash": "sha256:3a4055488875f830",
+    "scrapedAt": "2026-11-29T19:27:35.463Z",
+    "sourceHash": "sha256:cb3cc5d20ae5c4d6",
     "fromLang": "English",
     "toLang": "Finnish",
     "fromCode": "en",
     "toCode": "fi",
     "level": "CEFR A1",
     "levelShort": "A1",
-    "detailHref": "https://duolingodata.com/dat/fifen35v2.html",
+    "detailHref": "https://duolingodata.com/dat/fifen35v3.html",
     "parserVersion": 4,
     "indexUnitsCount": 35,
     "indexLessonsCount": 563,
@@ -18,7 +18,7 @@
       9,
       26
     ],
-    "detailHrefHash": "sha256:dfe522890d67b430",
+    "detailHrefHash": "sha256:d16525f56b51e76d",
     "scrapeWarnings": [
       "Section sizes aligned with current course summary",
       "Per-unit lesson counts estimated from course total"
@@ -299,7 +299,7 @@
         {
           "sectionIndex": 2,
           "unitIndex": 23,
-          "title": "Use words that end in i",
+          "title": "Use words that end in \"i\"",
           "activityPattern": [],
           "activities": 16,
           "estimated": true

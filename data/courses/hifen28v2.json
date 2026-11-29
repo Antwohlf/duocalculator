@@ -1,16 +1,16 @@
 {
   "meta": {
-    "key": "hifen28",
+    "key": "hifen28v2",
     "courseTitle": "English → Hindi",
-    "scrapedAt": "2026-11-22T10:45:13.404Z",
-    "sourceHash": "sha256:e64f0248e0bec012",
+    "scrapedAt": "2026-11-29T19:27:35.463Z",
+    "sourceHash": "sha256:74abb96449dca0d1",
     "fromLang": "English",
     "toLang": "Hindi",
     "fromCode": "en",
     "toCode": "hi",
     "level": "CEFR A1",
     "levelShort": "A1",
-    "detailHref": "https://duolingodata.com/dat/hifen28.html",
+    "detailHref": "https://duolingodata.com/dat/hifen28v2.html",
     "parserVersion": 4,
     "indexUnitsCount": 28,
     "indexLessonsCount": 474,
@@ -18,7 +18,7 @@
       5,
       23
     ],
-    "detailHrefHash": "sha256:3fad2aea6a6cabec",
+    "detailHrefHash": "sha256:4cc2bd362f85a5af",
     "scrapeWarnings": [
       "Section sizes aligned with current course summary",
       "Per-unit lesson counts estimated from course total"

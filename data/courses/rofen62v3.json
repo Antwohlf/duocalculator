@@ -1,25 +1,25 @@
 {
   "meta": {
-    "key": "dafen62v2",
-    "courseTitle": "English → Danish",
-    "scrapedAt": "2026-11-22T10:45:13.404Z",
-    "sourceHash": "sha256:fabb1a2e4b640dfd",
+    "key": "rofen62v3",
+    "courseTitle": "English → Romanian",
+    "scrapedAt": "2026-11-29T19:27:35.463Z",
+    "sourceHash": "sha256:54b97f3e75e90ea8",
     "fromLang": "English",
-    "toLang": "Danish",
+    "toLang": "Romanian",
     "fromCode": "en",
-    "toCode": "da",
+    "toCode": "ro",
     "level": "CEFR A1",
     "levelShort": "A1",
-    "detailHref": "https://duolingodata.com/dat/dafen62v2.html",
+    "detailHref": "https://duolingodata.com/dat/rofen62v3.html",
     "parserVersion": 4,
     "indexUnitsCount": 62,
-    "indexLessonsCount": 1004,
+    "indexLessonsCount": 1082,
     "sourceSectionCounts": [
       9,
       30,
       23
     ],
-    "detailHrefHash": "sha256:ec916ec8ef3b9fc5",
+    "detailHrefHash": "sha256:4e42fda271067b5d",
     "scrapeWarnings": [
       "Section sizes aligned with current course summary",
       "Per-unit lesson counts estimated from course total"
@@ -28,7 +28,7 @@
   },
   "totals": {
     "sections": 3,
-    "activities": 1004,
+    "activities": 1082,
     "units": 62,
     "estimated": true
   },
@@ -43,17 +43,17 @@
         {
           "sectionIndex": 1,
           "unitIndex": 1,
-          "title": "Say hello",
+          "title": "Introduce yourself",
           "activityPattern": [],
-          "activities": 17,
+          "activities": 18,
           "estimated": true
         },
         {
           "sectionIndex": 1,
           "unitIndex": 2,
-          "title": "Talk to family members",
+          "title": "Refer to others",
           "activityPattern": [],
-          "activities": 17,
+          "activities": 18,
           "estimated": true
         },
         {
@@ -61,55 +61,55 @@
           "unitIndex": 3,
           "title": "Greet people",
           "activityPattern": [],
-          "activities": 17,
+          "activities": 18,
           "estimated": true
         },
         {
           "sectionIndex": 1,
           "unitIndex": 4,
-          "title": "Say where you are from",
+          "title": "Talk about basic foods",
           "activityPattern": [],
-          "activities": 17,
+          "activities": 18,
           "estimated": true
         },
         {
           "sectionIndex": 1,
           "unitIndex": 5,
-          "title": "Order in a café",
+          "title": "Describe foods and drinks",
           "activityPattern": [],
-          "activities": 17,
+          "activities": 18,
           "estimated": true
         },
         {
           "sectionIndex": 1,
           "unitIndex": 6,
-          "title": "Describe people",
+          "title": "Name animals",
           "activityPattern": [],
-          "activities": 17,
+          "activities": 18,
           "estimated": true
         },
         {
           "sectionIndex": 1,
           "unitIndex": 7,
-          "title": "Talk about traveling",
+          "title": "Form the plural",
           "activityPattern": [],
-          "activities": 17,
+          "activities": 18,
           "estimated": true
         },
         {
           "sectionIndex": 1,
           "unitIndex": 8,
-          "title": "Identify basic foods",
+          "title": "Use adjectives",
           "activityPattern": [],
-          "activities": 17,
+          "activities": 18,
           "estimated": true
         },
         {
           "sectionIndex": 1,
           "unitIndex": 9,
-          "title": "Talk about home",
+          "title": "Use singular articles",
           "activityPattern": [],
-          "activities": 17,
+          "activities": 18,
           "estimated": true
         }
       ]
@@ -124,241 +124,241 @@
         {
           "sectionIndex": 2,
           "unitIndex": 1,
-          "title": "Speak politely",
+          "title": "Use plural articles",
           "activityPattern": [],
-          "activities": 17,
+          "activities": 18,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 2,
-          "title": "Use definite nouns",
+          "title": "Use the infinitive",
           "activityPattern": [],
-          "activities": 17,
+          "activities": 18,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 3,
-          "title": "Buy items",
+          "title": "Express possession",
+          "activityPattern": [],
+          "activities": 18,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 4,
+          "title": "Use numbers",
+          "activityPattern": [],
+          "activities": 18,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 5,
+          "title": "Describe clothing",
+          "activityPattern": [],
+          "activities": 18,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 6,
+          "title": "Make comparisons",
+          "activityPattern": [],
+          "activities": 18,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 7,
+          "title": "Talk about habits",
+          "activityPattern": [],
+          "activities": 18,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 8,
+          "title": "Name colors",
+          "activityPattern": [],
+          "activities": 18,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 9,
+          "title": "Apply numerical order",
+          "activityPattern": [],
+          "activities": 18,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 10,
+          "title": "Refer to present actions",
+          "activityPattern": [],
+          "activities": 18,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 11,
+          "title": "Tell dates and times",
+          "activityPattern": [],
+          "activities": 18,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 12,
+          "title": "Introduce your family",
+          "activityPattern": [],
+          "activities": 18,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 13,
+          "title": "Use pronouns",
+          "activityPattern": [],
+          "activities": 18,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 14,
+          "title": "Discuss work",
+          "activityPattern": [],
+          "activities": 18,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 15,
+          "title": "Describe jobs",
+          "activityPattern": [],
+          "activities": 18,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 16,
+          "title": "Use prepositions",
+          "activityPattern": [],
+          "activities": 18,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 17,
+          "title": "Distinguish variations",
+          "activityPattern": [],
+          "activities": 18,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 18,
+          "title": "Express measurement",
+          "activityPattern": [],
+          "activities": 18,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 19,
+          "title": "Refer to common objects",
+          "activityPattern": [],
+          "activities": 18,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 20,
+          "title": "Use pronouns",
           "activityPattern": [],
           "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 2,
-          "unitIndex": 4,
-          "title": "Describe activities",
-          "activityPattern": [],
-          "activities": 16,
-          "estimated": true
-        },
-        {
-          "sectionIndex": 2,
-          "unitIndex": 5,
-          "title": "Plan small trips",
-          "activityPattern": [],
-          "activities": 16,
-          "estimated": true
-        },
-        {
-          "sectionIndex": 2,
-          "unitIndex": 6,
-          "title": "Describe your family",
-          "activityPattern": [],
-          "activities": 16,
-          "estimated": true
-        },
-        {
-          "sectionIndex": 2,
-          "unitIndex": 7,
-          "title": "Identify ingredients",
-          "activityPattern": [],
-          "activities": 16,
-          "estimated": true
-        },
-        {
-          "sectionIndex": 2,
-          "unitIndex": 8,
-          "title": "Talk about hygge",
-          "activityPattern": [],
-          "activities": 16,
-          "estimated": true
-        },
-        {
-          "sectionIndex": 2,
-          "unitIndex": 9,
-          "title": "Use the future tense",
-          "activityPattern": [],
-          "activities": 16,
-          "estimated": true
-        },
-        {
-          "sectionIndex": 2,
-          "unitIndex": 10,
-          "title": "Describe clothes",
-          "activityPattern": [],
-          "activities": 16,
-          "estimated": true
-        },
-        {
-          "sectionIndex": 2,
-          "unitIndex": 11,
-          "title": "Use plural nouns",
-          "activityPattern": [],
-          "activities": 16,
-          "estimated": true
-        },
-        {
-          "sectionIndex": 2,
-          "unitIndex": 12,
-          "title": "Ask for prices",
-          "activityPattern": [],
-          "activities": 16,
-          "estimated": true
-        },
-        {
-          "sectionIndex": 2,
-          "unitIndex": 13,
-          "title": "Plan a date",
-          "activityPattern": [],
-          "activities": 16,
-          "estimated": true
-        },
-        {
-          "sectionIndex": 2,
-          "unitIndex": 14,
-          "title": "Make small talk",
-          "activityPattern": [],
-          "activities": 16,
-          "estimated": true
-        },
-        {
-          "sectionIndex": 2,
-          "unitIndex": 15,
-          "title": "Use ordinals",
-          "activityPattern": [],
-          "activities": 16,
-          "estimated": true
-        },
-        {
-          "sectionIndex": 2,
-          "unitIndex": 16,
-          "title": "Ask for directions",
-          "activityPattern": [],
-          "activities": 16,
-          "estimated": true
-        },
-        {
-          "sectionIndex": 2,
-          "unitIndex": 17,
-          "title": "Describe your work",
-          "activityPattern": [],
-          "activities": 16,
-          "estimated": true
-        },
-        {
-          "sectionIndex": 2,
-          "unitIndex": 18,
-          "title": "Talk at a restaurant",
-          "activityPattern": [],
-          "activities": 16,
-          "estimated": true
-        },
-        {
-          "sectionIndex": 2,
-          "unitIndex": 19,
-          "title": "Discuss hobbies",
-          "activityPattern": [],
-          "activities": 16,
-          "estimated": true
-        },
-        {
-          "sectionIndex": 2,
-          "unitIndex": 20,
-          "title": "Talk about the weather",
-          "activityPattern": [],
-          "activities": 16,
-          "estimated": true
-        },
-        {
-          "sectionIndex": 2,
           "unitIndex": 21,
-          "title": "Describe travel plans",
+          "title": "Describe properties",
           "activityPattern": [],
-          "activities": 16,
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 22,
-          "title": "Plan an outing",
+          "title": "Refine noun usage",
           "activityPattern": [],
-          "activities": 16,
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 23,
-          "title": "Communicate at school",
+          "title": "Talk about places",
           "activityPattern": [],
-          "activities": 16,
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 24,
-          "title": "Discuss your health",
+          "title": "Express nationality",
           "activityPattern": [],
-          "activities": 16,
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 25,
-          "title": "Describe rural areas",
+          "title": "Discuss politics",
           "activityPattern": [],
-          "activities": 16,
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 26,
-          "title": "Discuss plans",
+          "title": "Use conjunctions",
           "activityPattern": [],
-          "activities": 16,
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 27,
-          "title": "Describe locations",
+          "title": "Use adverbs",
           "activityPattern": [],
-          "activities": 16,
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 28,
-          "title": "Plan a party",
+          "title": "Use pronouns",
           "activityPattern": [],
-          "activities": 16,
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 29,
-          "title": "Describe your kitchen",
+          "title": "Use prepositions",
           "activityPattern": [],
-          "activities": 16,
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 30,
-          "title": "Talk about language",
+          "title": "Describe the human body",
           "activityPattern": [],
-          "activities": 16,
+          "activities": 17,
           "estimated": true
         }
       ]
@@ -373,185 +373,185 @@
         {
           "sectionIndex": 3,
           "unitIndex": 1,
-          "title": "Use the genitive case",
+          "title": "Refer to people",
           "activityPattern": [],
-          "activities": 16,
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 2,
-          "title": "Describe tasks at home",
+          "title": "Talk about your home",
           "activityPattern": [],
-          "activities": 16,
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 3,
-          "title": "Discuss relationships",
+          "title": "Say how you feel",
           "activityPattern": [],
-          "activities": 16,
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 4,
-          "title": "Use definite plurals",
+          "title": "Talk about yourself",
           "activityPattern": [],
-          "activities": 16,
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 5,
-          "title": "Tell fairy tales",
+          "title": "Talk about travels",
           "activityPattern": [],
-          "activities": 16,
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 6,
-          "title": "Describe your self care",
+          "title": "Refer to past actions",
           "activityPattern": [],
-          "activities": 16,
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 7,
-          "title": "Discuss the news",
+          "title": "Describe nature",
           "activityPattern": [],
-          "activities": 16,
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 8,
-          "title": "Use superlatives",
+          "title": "Discuss science",
           "activityPattern": [],
-          "activities": 16,
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 9,
-          "title": "Do online shopping",
+          "title": "Use the past tense",
           "activityPattern": [],
-          "activities": 16,
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 10,
-          "title": "Describe DIY projects",
+          "title": "Talk about education",
           "activityPattern": [],
-          "activities": 16,
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 11,
-          "title": "Express your feelings",
+          "title": "Express unfinished actions",
           "activityPattern": [],
-          "activities": 16,
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 12,
-          "title": "Identify Danish dishes",
+          "title": "Express possibility",
           "activityPattern": [],
-          "activities": 16,
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 13,
-          "title": "Comment on sports",
+          "title": "Discuss to art",
           "activityPattern": [],
-          "activities": 16,
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 14,
-          "title": "Talk about cultural events",
+          "title": "Describe your hobbies",
           "activityPattern": [],
-          "activities": 16,
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 15,
-          "title": "Use sentence inversion",
+          "title": "Talk about sports",
           "activityPattern": [],
-          "activities": 16,
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 16,
-          "title": "Discuss the weather",
+          "title": "Project future events",
           "activityPattern": [],
-          "activities": 16,
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 17,
-          "title": "Talk about Danish holidays",
+          "title": "Use gerunds",
           "activityPattern": [],
-          "activities": 16,
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 18,
-          "title": "Describe Nordic nature",
+          "title": "Say what you would do",
           "activityPattern": [],
-          "activities": 16,
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 19,
-          "title": "Use slang",
+          "title": "Make impersonal remarks",
           "activityPattern": [],
-          "activities": 16,
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 20,
-          "title": "Discuss science",
+          "title": "Talk about economics",
           "activityPattern": [],
-          "activities": 16,
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 21,
-          "title": "Explain Norse mythology",
+          "title": "Identify medical issues",
           "activityPattern": [],
-          "activities": 16,
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 22,
-          "title": "Talk about Vikings",
+          "title": "Refer to holidays",
           "activityPattern": [],
-          "activities": 16,
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 23,
-          "title": "Talk about the future",
+          "title": "Discuss religion",
           "activityPattern": [],
-          "activities": 16,
+          "activities": 17,
           "estimated": true
         }
       ]

@@ -1,26 +1,25 @@
 {
   "meta": {
-    "key": "csfen88v2",
-    "courseTitle": "English → Czech",
-    "scrapedAt": "2026-11-22T10:45:13.404Z",
-    "sourceHash": "sha256:241e8c7ce8452264",
+    "key": "trfen67v3",
+    "courseTitle": "English → Turkish",
+    "scrapedAt": "2026-11-29T19:27:35.463Z",
+    "sourceHash": "sha256:5d0179e82cffe0b0",
     "fromLang": "English",
-    "toLang": "Czech",
+    "toLang": "Turkish",
     "fromCode": "en",
-    "toCode": "cs",
-    "level": "CEFR A2",
-    "levelShort": "A2",
-    "detailHref": "https://duolingodata.com/dat/csfen88v2.html",
+    "toCode": "tr",
+    "level": "CEFR A1",
+    "levelShort": "A1",
+    "detailHref": "https://duolingodata.com/dat/trfen67v3.html",
     "parserVersion": 4,
-    "indexUnitsCount": 88,
-    "indexLessonsCount": 1592,
+    "indexUnitsCount": 67,
+    "indexLessonsCount": 902,
     "sourceSectionCounts": [
       9,
       30,
-      30,
-      19
+      28
     ],
-    "detailHrefHash": "sha256:49c77fde0953bc07",
+    "detailHrefHash": "sha256:42aea5fcd4f6b1ac",
     "scrapeWarnings": [
       "Section sizes aligned with current course summary",
       "Per-unit lesson counts estimated from course total"
@@ -28,9 +27,9 @@
     "schemaVersion": "2.0.0"
   },
   "totals": {
-    "sections": 4,
-    "activities": 1592,
-    "units": 88,
+    "sections": 3,
+    "activities": 902,
+    "units": 67,
     "estimated": true
   },
   "sections": [
@@ -44,73 +43,73 @@
         {
           "sectionIndex": 1,
           "unitIndex": 1,
-          "title": "Use basic sentences",
+          "title": "Talk about food and drinks",
           "activityPattern": [],
-          "activities": 19,
+          "activities": 14,
           "estimated": true
         },
         {
           "sectionIndex": 1,
           "unitIndex": 2,
-          "title": "Introduce people",
+          "title": "Use common phrases",
           "activityPattern": [],
-          "activities": 19,
+          "activities": 14,
           "estimated": true
         },
         {
           "sectionIndex": 1,
           "unitIndex": 3,
-          "title": "Use masculine forms",
+          "title": "Describe things",
           "activityPattern": [],
-          "activities": 19,
+          "activities": 14,
           "estimated": true
         },
         {
           "sectionIndex": 1,
           "unitIndex": 4,
-          "title": "Use feminine forms",
+          "title": "Talk about food",
           "activityPattern": [],
-          "activities": 19,
+          "activities": 14,
           "estimated": true
         },
         {
           "sectionIndex": 1,
           "unitIndex": 5,
-          "title": "Use neuter forms",
+          "title": "Say what you do",
           "activityPattern": [],
-          "activities": 19,
+          "activities": 14,
           "estimated": true
         },
         {
           "sectionIndex": 1,
           "unitIndex": 6,
-          "title": "Describe something",
+          "title": "Describe animals",
           "activityPattern": [],
-          "activities": 19,
+          "activities": 14,
           "estimated": true
         },
         {
           "sectionIndex": 1,
           "unitIndex": 7,
-          "title": "Describe people",
+          "title": "Form the plural",
           "activityPattern": [],
-          "activities": 19,
+          "activities": 14,
           "estimated": true
         },
         {
           "sectionIndex": 1,
           "unitIndex": 8,
-          "title": "Ask questions",
+          "title": "Describe things",
           "activityPattern": [],
-          "activities": 19,
+          "activities": 14,
           "estimated": true
         },
         {
           "sectionIndex": 1,
           "unitIndex": 9,
-          "title": "Use the plural",
+          "title": "Say who something belongs to",
           "activityPattern": [],
-          "activities": 18,
+          "activities": 14,
           "estimated": true
         }
       ]
@@ -125,248 +124,248 @@
         {
           "sectionIndex": 2,
           "unitIndex": 1,
-          "title": "Talk about names",
+          "title": "Talk about occupations",
           "activityPattern": [],
-          "activities": 18,
+          "activities": 14,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 2,
-          "title": "Discuss food and drink",
+          "title": "Use indirect objects",
           "activityPattern": [],
-          "activities": 18,
+          "activities": 14,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 3,
-          "title": "Talk about animals",
+          "title": "Ask questions",
           "activityPattern": [],
-          "activities": 18,
+          "activities": 14,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 4,
-          "title": "Use the accusative",
+          "title": "Talk about places",
           "activityPattern": [],
-          "activities": 18,
+          "activities": 14,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 5,
-          "title": "Address people",
+          "title": "Use numbers",
           "activityPattern": [],
-          "activities": 18,
+          "activities": 14,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 6,
-          "title": "Make inquiries",
+          "title": "Discuss clothing",
           "activityPattern": [],
-          "activities": 18,
+          "activities": 14,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 7,
-          "title": "Use personal pronouns",
+          "title": "Describe current actions",
           "activityPattern": [],
-          "activities": 18,
+          "activities": 14,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 8,
-          "title": "Say whose something is",
+          "title": "Tell time",
           "activityPattern": [],
-          "activities": 18,
+          "activities": 14,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 9,
-          "title": "Talk about colors",
+          "title": "Describe where things are coming from",
           "activityPattern": [],
-          "activities": 18,
+          "activities": 14,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 10,
-          "title": "Use the present tense",
+          "title": "Talk about colors",
           "activityPattern": [],
-          "activities": 18,
+          "activities": 14,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 11,
-          "title": "Talk about family",
+          "title": "Discuss where you're going",
           "activityPattern": [],
-          "activities": 18,
+          "activities": 14,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 12,
-          "title": "Discuss clothing",
+          "title": "Say what time it is",
           "activityPattern": [],
-          "activities": 18,
+          "activities": 14,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 13,
-          "title": "Use demonstratives",
+          "title": "Say where things are",
           "activityPattern": [],
-          "activities": 18,
+          "activities": 14,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 14,
-          "title": "Say when and where",
+          "title": "Describe people",
           "activityPattern": [],
-          "activities": 18,
+          "activities": 14,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 15,
-          "title": "Use basic numbers",
+          "title": "Form complex sentences",
           "activityPattern": [],
-          "activities": 18,
+          "activities": 14,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 16,
-          "title": "Join simple sentences",
+          "title": "Ask questions",
           "activityPattern": [],
-          "activities": 18,
+          "activities": 14,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 17,
-          "title": "Use infinitives",
+          "title": "Describe family members",
           "activityPattern": [],
-          "activities": 18,
+          "activities": 14,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 18,
-          "title": "Describe the household",
+          "title": "Use pronouns",
           "activityPattern": [],
-          "activities": 18,
+          "activities": 14,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 19,
-          "title": "Talk about the past",
+          "title": "Use adverbs",
           "activityPattern": [],
-          "activities": 18,
+          "activities": 14,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 20,
-          "title": "Say what's happening",
+          "title": "Say what is not",
           "activityPattern": [],
-          "activities": 18,
+          "activities": 14,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 21,
-          "title": "Use numbers",
+          "title": "Say where people are from",
           "activityPattern": [],
-          "activities": 18,
+          "activities": 14,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 22,
-          "title": "Describe things",
+          "title": "Use infinitives",
           "activityPattern": [],
-          "activities": 18,
+          "activities": 14,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 23,
-          "title": "Name days of the week",
+          "title": "Discuss trips",
           "activityPattern": [],
-          "activities": 18,
+          "activities": 13,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 24,
-          "title": "Refer to locations",
+          "title": "Talk about people",
           "activityPattern": [],
-          "activities": 18,
+          "activities": 13,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 25,
-          "title": "Use bigger numbers",
+          "title": "Form ordinal numbers",
           "activityPattern": [],
-          "activities": 18,
+          "activities": 13,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 26,
-          "title": "Discuss the body",
+          "title": "Say what's happening now",
           "activityPattern": [],
-          "activities": 18,
+          "activities": 13,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 27,
-          "title": "Name months",
+          "title": "Identify objects",
           "activityPattern": [],
-          "activities": 18,
+          "activities": 13,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 28,
-          "title": "Use the locative",
+          "title": "Discuss past events",
           "activityPattern": [],
-          "activities": 18,
+          "activities": 13,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 29,
-          "title": "Use ordinal numbers",
+          "title": "Describe things",
           "activityPattern": [],
-          "activities": 18,
+          "activities": 13,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 30,
-          "title": "Talk about the past",
+          "title": "Talk about the future",
           "activityPattern": [],
-          "activities": 18,
+          "activities": 13,
           "estimated": true
         }
       ]
     },
     {
       "sectionIndex": 3,
-      "unitCount": 30,
+      "unitCount": 28,
       "title": ":",
       "rawTitle": "CEFR A1:",
       "cefr": "A1",
@@ -374,402 +373,225 @@
         {
           "sectionIndex": 3,
           "unitIndex": 1,
-          "title": "Use modal verbs",
+          "title": "Discuss school life",
           "activityPattern": [],
-          "activities": 18,
+          "activities": 13,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 2,
-          "title": "Use indefinite words",
+          "title": "Use negation",
           "activityPattern": [],
-          "activities": 18,
+          "activities": 13,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 3,
-          "title": "Discuss family",
+          "title": "Make suggestions",
           "activityPattern": [],
-          "activities": 18,
+          "activities": 13,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 4,
-          "title": "Talk about countries",
+          "title": "Connect two clauses",
           "activityPattern": [],
-          "activities": 18,
+          "activities": 13,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 5,
-          "title": "Discuss skills",
+          "title": "Use reflexive pronouns",
           "activityPattern": [],
-          "activities": 18,
+          "activities": 13,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 6,
-          "title": "Put events in sequence",
+          "title": "Describe abstract objects",
           "activityPattern": [],
-          "activities": 18,
+          "activities": 13,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 7,
-          "title": "Use the instrumental",
+          "title": "Use gerunds",
           "activityPattern": [],
-          "activities": 18,
+          "activities": 13,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 8,
-          "title": "Say what would happen",
+          "title": "Talk about the present",
           "activityPattern": [],
-          "activities": 18,
+          "activities": 13,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 9,
-          "title": "Discuss nationalities",
+          "title": "Use adjectives and adverbs",
           "activityPattern": [],
-          "activities": 18,
+          "activities": 13,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 10,
-          "title": "Talk about travel",
+          "title": "Talk to a doctor",
           "activityPattern": [],
-          "activities": 18,
+          "activities": 13,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 11,
-          "title": "Say who you're with",
+          "title": "Use negation",
           "activityPattern": [],
-          "activities": 18,
+          "activities": 13,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 12,
-          "title": "Use modal verbs",
+          "title": "Talk about old habits",
           "activityPattern": [],
-          "activities": 18,
+          "activities": 13,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 13,
-          "title": "Discuss past actions",
+          "title": "Indicate periods of time",
           "activityPattern": [],
-          "activities": 18,
+          "activities": 13,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 14,
-          "title": "Talk about jobs",
+          "title": "Talk about politics",
           "activityPattern": [],
-          "activities": 18,
+          "activities": 13,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 15,
-          "title": "Say how long ago",
+          "title": "Express abilities",
           "activityPattern": [],
-          "activities": 18,
+          "activities": 13,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 16,
-          "title": "Talk about nature",
+          "title": "Talk about obligations",
           "activityPattern": [],
-          "activities": 18,
+          "activities": 13,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 17,
-          "title": "Say who said what",
+          "title": "Discuss sports",
           "activityPattern": [],
-          "activities": 18,
+          "activities": 13,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 18,
-          "title": "Give instructions",
+          "title": "Talk about the past",
           "activityPattern": [],
-          "activities": 18,
+          "activities": 13,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 19,
-          "title": "Talk about the future",
+          "title": "Describe nature",
           "activityPattern": [],
-          "activities": 18,
+          "activities": 13,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 20,
-          "title": "Use the dative",
+          "title": "Say what might happen",
           "activityPattern": [],
-          "activities": 18,
+          "activities": 13,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 21,
-          "title": "Discuss the future",
+          "title": "Describe what happens to something",
           "activityPattern": [],
-          "activities": 18,
+          "activities": 13,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 22,
-          "title": "Talk about sports",
+          "title": "Discuss art",
           "activityPattern": [],
-          "activities": 18,
+          "activities": 13,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 23,
-          "title": "Discuss communication",
+          "title": "Use passive voice",
           "activityPattern": [],
-          "activities": 18,
+          "activities": 13,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 24,
-          "title": "Use possessives",
+          "title": "Talk about time",
           "activityPattern": [],
-          "activities": 18,
+          "activities": 13,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 25,
-          "title": "Use dative prepositions",
+          "title": "Use relative pronouns",
           "activityPattern": [],
-          "activities": 18,
+          "activities": 13,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 26,
-          "title": "Discuss politics",
+          "title": "Discuss science",
           "activityPattern": [],
-          "activities": 18,
+          "activities": 13,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 27,
-          "title": "Use reflexive pronouns",
+          "title": "Talk about economy",
           "activityPattern": [],
-          "activities": 18,
+          "activities": 13,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 28,
-          "title": "Use relative pronouns",
+          "title": "Communicate with Turks",
           "activityPattern": [],
-          "activities": 18,
-          "estimated": true
-        },
-        {
-          "sectionIndex": 3,
-          "unitIndex": 29,
-          "title": "Describe feelings",
-          "activityPattern": [],
-          "activities": 18,
-          "estimated": true
-        },
-        {
-          "sectionIndex": 3,
-          "unitIndex": 30,
-          "title": "Talk about directions",
-          "activityPattern": [],
-          "activities": 18,
-          "estimated": true
-        }
-      ]
-    },
-    {
-      "sectionIndex": 4,
-      "unitCount": 19,
-      "title": ":",
-      "rawTitle": "CEFR A2:",
-      "cefr": "A2",
-      "units": [
-        {
-          "sectionIndex": 4,
-          "unitIndex": 1,
-          "title": "Discuss education",
-          "activityPattern": [],
-          "activities": 18,
-          "estimated": true
-        },
-        {
-          "sectionIndex": 4,
-          "unitIndex": 2,
-          "title": "Use verbs of motion",
-          "activityPattern": [],
-          "activities": 18,
-          "estimated": true
-        },
-        {
-          "sectionIndex": 4,
-          "unitIndex": 3,
-          "title": "Discuss transportation",
-          "activityPattern": [],
-          "activities": 18,
-          "estimated": true
-        },
-        {
-          "sectionIndex": 4,
-          "unitIndex": 4,
-          "title": "Order at a restaurant",
-          "activityPattern": [],
-          "activities": 18,
-          "estimated": true
-        },
-        {
-          "sectionIndex": 4,
-          "unitIndex": 5,
-          "title": "Talk about body parts",
-          "activityPattern": [],
-          "activities": 18,
-          "estimated": true
-        },
-        {
-          "sectionIndex": 4,
-          "unitIndex": 6,
-          "title": "Discuss science",
-          "activityPattern": [],
-          "activities": 18,
-          "estimated": true
-        },
-        {
-          "sectionIndex": 4,
-          "unitIndex": 7,
-          "title": "Talk about romance",
-          "activityPattern": [],
-          "activities": 18,
-          "estimated": true
-        },
-        {
-          "sectionIndex": 4,
-          "unitIndex": 8,
-          "title": "Use passive forms",
-          "activityPattern": [],
-          "activities": 18,
-          "estimated": true
-        },
-        {
-          "sectionIndex": 4,
-          "unitIndex": 9,
-          "title": "Use dative numbers",
-          "activityPattern": [],
-          "activities": 18,
-          "estimated": true
-        },
-        {
-          "sectionIndex": 4,
-          "unitIndex": 10,
-          "title": "Talk about the office",
-          "activityPattern": [],
-          "activities": 18,
-          "estimated": true
-        },
-        {
-          "sectionIndex": 4,
-          "unitIndex": 11,
-          "title": "Talk about shopping",
-          "activityPattern": [],
-          "activities": 18,
-          "estimated": true
-        },
-        {
-          "sectionIndex": 4,
-          "unitIndex": 12,
-          "title": "Express your wishes",
-          "activityPattern": [],
-          "activities": 18,
-          "estimated": true
-        },
-        {
-          "sectionIndex": 4,
-          "unitIndex": 13,
-          "title": "Tackle abstract topics",
-          "activityPattern": [],
-          "activities": 18,
-          "estimated": true
-        },
-        {
-          "sectionIndex": 4,
-          "unitIndex": 14,
-          "title": "Say what used to be",
-          "activityPattern": [],
-          "activities": 18,
-          "estimated": true
-        },
-        {
-          "sectionIndex": 4,
-          "unitIndex": 15,
-          "title": "Discuss arts",
-          "activityPattern": [],
-          "activities": 18,
-          "estimated": true
-        },
-        {
-          "sectionIndex": 4,
-          "unitIndex": 16,
-          "title": "Talk about the news",
-          "activityPattern": [],
-          "activities": 18,
-          "estimated": true
-        },
-        {
-          "sectionIndex": 4,
-          "unitIndex": 17,
-          "title": "Use relative pronouns",
-          "activityPattern": [],
-          "activities": 18,
-          "estimated": true
-        },
-        {
-          "sectionIndex": 4,
-          "unitIndex": 18,
-          "title": "Talk like the locals",
-          "activityPattern": [],
-          "activities": 18,
-          "estimated": true
-        },
-        {
-          "sectionIndex": 4,
-          "unitIndex": 19,
-          "title": "Use common proverbs",
-          "activityPattern": [],
-          "activities": 18,
+          "activities": 13,
           "estimated": true
         }
       ]

@@ -338,11 +338,12 @@ export function parseCourseDetail(html, meta) {
   // Use the summary only when its counts add up to the current course index.
   let summaryByIndex = new Map();
   for (let start = 0; start < sections.length; start += 1) {
-    if (sections[start].sectionIndex !== 1) continue;
+    const firstIndex = meta.toLang === 'Math' ? sections[start].sectionIndex : 1;
+    if (sections[start].sectionIndex !== firstIndex) continue;
     const candidate = new Map();
     for (let cursor = start; cursor < sections.length; cursor += 1) {
       const section = sections[cursor];
-      if (section.sectionIndex !== candidate.size + 1) break;
+      if (section.sectionIndex !== candidate.size + firstIndex) break;
       candidate.set(section.sectionIndex, section);
     }
     const count = [...candidate.values()].reduce((sum, section) => sum + section.unitCount, 0);
@@ -353,6 +354,27 @@ export function parseCourseDetail(html, meta) {
   }
   if (summaryByIndex.size > 0) {
     const detailByIndex = new Map(filteredSections.map((section) => [section.sectionIndex, section]));
+    // Math uses course-wide unit numbers and labels each row with its grade.
+    // A broken heading can therefore be recovered only when every row agrees
+    // with another grade and falls inside that grade's summary range.
+    if (meta.toLang === 'Math') {
+      let offset = 0;
+      const ranges = new Map();
+      for (const section of summaryByIndex.values()) {
+        ranges.set(section.sectionIndex, [offset + 1, offset + section.unitCount]);
+        offset += section.unitCount;
+      }
+      for (const section of filteredSections) {
+        const grade = section.units[0]?.sourceSectionNumber;
+        const range = ranges.get(grade);
+        if (grade !== section.sectionIndex && range && !detailByIndex.has(grade) &&
+            section.units.every((unit) => unit.sourceSectionNumber === grade && unit.unitIndex >= range[0] && unit.unitIndex <= range[1])) {
+          detailByIndex.delete(section.sectionIndex);
+          detailByIndex.set(grade, { ...section, sectionIndex: grade, units: section.units.map((unit) => ({ ...unit, sectionIndex: grade })) });
+          warnings.push(`Reassigned mislabeled Math section ${section.sectionIndex} to grade ${grade}`);
+        }
+      }
+    }
     filteredSections = [...summaryByIndex.values()].map((section) => {
       const detail = detailByIndex.get(section.sectionIndex);
       return detail ? { ...detail, unitCount: section.unitCount } : { ...section, units: [] };
@@ -360,15 +382,20 @@ export function parseCourseDetail(html, meta) {
     warnings.push('Section sizes aligned with current course summary');
   }
 
+  let mathOffset = 0;
   for (const section of filteredSections) {
     // Some source pages number units continuously across course sections.
     // Normalize a complete, contiguous range to local 1-based positions.
     const sourcePositions = [...new Set(section.units.map((unit) => unit.unitIndex))].sort((a, b) => a - b);
-    if (sourcePositions.length === section.unitCount &&
+    if (meta.toLang === 'Math' && summaryByIndex.size && sourcePositions.length &&
+        sourcePositions.every((position) => position > mathOffset && position <= mathOffset + section.unitCount)) {
+      section.units.forEach((unit) => { unit.unitIndex -= mathOffset; });
+    } else if (sourcePositions.length === section.unitCount &&
         sourcePositions.at(-1) - sourcePositions[0] + 1 === section.unitCount) {
       const offset = sourcePositions[0] - 1;
       if (offset) section.units.forEach((unit) => { unit.unitIndex -= offset; });
     }
+    mathOffset += section.unitCount;
 
     // Preserve real unit positions even when the source omits a row. A missing
     // title is explicit rather than shifting every later target unit.

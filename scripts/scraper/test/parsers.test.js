@@ -134,6 +134,23 @@ test('grouped course headings count units instead of groups', () => {
   );
 });
 
+test('math summary recovers missing and mislabeled grades using row numbers', () => {
+  const html = [
+    'Grade 2 (2 Units)', 'Grade 3 (2 Units)', 'Grade 4 (2 Units)',
+    'Grade 2 (2 Units):', '2 1 First', '2 2 Second',
+    'Grade 3 (2 Units):', '4 5 Fifth', '4 6 Sixth',
+  ].join('<br>');
+  const detail = parseCourseDetail(html, { toLang: 'Math', unitsCount: 6, lessonsCount: 30 });
+  assert.deepEqual(detail.sections.map((section) => section.sectionIndex), [2, 3, 4]);
+  assert.deepEqual(detail.sections[1].units.map((unit) => unit.title), [
+    'Unit 1 (details unavailable)', 'Unit 2 (details unavailable)',
+  ]);
+  assert.deepEqual(detail.sections[2].units.map((unit) => [unit.unitIndex, unit.sectionIndex, unit.title]), [
+    [1, 4, 'Fifth'], [2, 4, 'Sixth'],
+  ]);
+  assert.equal(detail.totals.units, 6);
+});
+
 test('unknown lesson totals stay unknown across alternative layouts', () => {
   const html = 'Stage 1 (2 units) Grades<br>1 1 First<br>1 2 Second<br>Stage 1 (1 unit) Topics<br>1 1 Topic';
   const detail = parseCourseDetail(html, { unitsCount: 2, lessonsCount: null });

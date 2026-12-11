@@ -2082,8 +2082,7 @@ async function updateLastVerifiedTime() {
     dom.lastUpdatedTime.dateTime = scrapedAt.toISOString();
   } catch (error) {
     console.warn("Unable to load /data/manifest.json for verified badge.", error);
-    const now = new Date();
-    dom.lastUpdatedTime.textContent = formatDateShort(now);
-    dom.lastUpdatedTime.dateTime = now.toISOString();
+    dom.lastUpdatedTime.textContent = "Unavailable";
+    dom.lastUpdatedTime.removeAttribute("datetime");
   }
 }

@@ -13,6 +13,10 @@ const fixturesDir = new URL('./fixtures/validate/', import.meta.url);
 
 async function runValidate(fixtureName, extraArgs = []) {
   const dataDir = fileURLToPath(new URL(`${fixtureName}/`, fixturesDir));
+  return runValidateDirectory(dataDir, extraArgs);
+}
+
+async function runValidateDirectory(dataDir, extraArgs = []) {
   try {
     const result = await execFileAsync('node', ['validate.js', '--data', dataDir, ...extraArgs], {
       cwd: scraperDir,
@@ -26,6 +30,95 @@ async function runValidate(fixtureName, extraArgs = []) {
       stderr: error.stderr ?? error.message,
     };
   }
+}
+
+async function writeSourceUnitMismatchData(dataDir, detailKey = 'rufes71') {
+  const scrapedAt = '2026-12-10T00:00:00.000Z';
+  const detailHref = `https://duolingodata.com/dat/${detailKey}.html`;
+  const course = {
+    courseId: detailHref,
+    key: detailHref,
+    title: 'Spanish → Russian',
+    fromLang: 'Spanish',
+    toLang: 'Russian',
+    fromCode: 'es',
+    toCode: 'ru',
+    unitsCount: 71,
+    lessonsCount: 1196,
+    updated: '26.11',
+    detailHref,
+    hasDetail: true,
+    lastUpdated: scrapedAt,
+    detailKey,
+    detailAvailable: true,
+  };
+  const manifest = {
+    version: '1.0.0',
+    schemaVersion: '2.0.0',
+    scrapedAt,
+    scrapedAtUnix: Date.parse(scrapedAt) / 1000,
+    lastSuccessfulScrape: scrapedAt,
+    lastAttemptedScrape: scrapedAt,
+    scrapeDurationMs: 1000,
+    courseCount: 1,
+    detailCount: 1,
+    failedCourses: [],
+    checksum: 'sha256:test',
+    source: 'https://duolingodata.com/',
+    nextUpdate: '2026-12-17T03:00:00.000Z',
+  };
+  const courses = {
+    meta: {
+      scrapedAt,
+      totalCourses: 1,
+      source: 'https://duolingodata.com/',
+      schemaVersion: '2.0.0',
+    },
+    courses: [course],
+  };
+  let remainingLessons = 1196;
+  let unitOrdinal = 0;
+  const sectionUnitCounts = [9, 30, 31];
+  const sections = sectionUnitCounts.map((unitCount, sectionIndex) => ({
+    sectionIndex: sectionIndex + 1,
+    unitCount,
+    title: `Section ${sectionIndex + 1}`,
+    units: Array.from({ length: unitCount }, (_, index) => {
+      const unitsAfterThis = 70 - unitOrdinal - 1;
+      const activities = Math.ceil(remainingLessons / (unitsAfterThis + 1));
+      remainingLessons -= activities;
+      unitOrdinal++;
+      return {
+        sectionIndex: sectionIndex + 1,
+        unitIndex: index + 1,
+        title: `Unit ${index + 1}`,
+        activityPattern: [],
+        activities,
+        estimated: true,
+      };
+    }),
+  }));
+  const detail = {
+    meta: {
+      key: detailKey,
+      courseTitle: course.title,
+      scrapedAt,
+      sourceHash: 'sha256:test',
+      detailHref,
+      detailHrefHash: 'sha256:test',
+      parserVersion: 4,
+      indexUnitsCount: 71,
+      indexLessonsCount: 1196,
+      scrapeWarnings: ['Per-unit lesson counts estimated from course total'],
+    },
+    totals: { sections: 3, units: 70, activities: 1196, estimated: true },
+    sections,
+  };
+
+  await mkdir(join(dataDir, 'courses'), { recursive: true });
+  await writeFile(join(dataDir, 'manifest.json'), JSON.stringify(manifest));
+  await writeFile(join(dataDir, 'courses.json'), JSON.stringify(courses));
+  await writeFile(join(dataDir, 'courses', `${detailKey}.json`), JSON.stringify(detail));
 }
 
 test('validate passes on well-formed data', async () => {
@@ -87,4 +180,29 @@ test('v2 validation rejects a missing active detail', async () => {
   const result = await execFileAsync('node', ['validate.js', '--data', dataDir, '--error-threshold', '0'], { cwd: scraperDir }).catch((error) => error);
   assert.equal(result.code, 1);
   assert.match(result.stderr, /missing detail for esfen/i);
+});
+
+test('v2 validation reports the known Spanish → Russian source count mismatch as a warning', async () => {
+  const dataDir = await mkdtemp(join(tmpdir(), 'duo-known-source-mismatch-'));
+  try {
+    await writeSourceUnitMismatchData(dataDir);
+    const result = await runValidateDirectory(dataDir, ['--error-threshold', '0']);
+    assert.equal(result.code, 0, result.stderr);
+    assert.match(result.stdout, /rufes71: source index lists 71 units, but its detail page lists 70/);
+    assert.match(result.stdout, /accepted known source mismatch/);
+  } finally {
+    await rm(dataDir, { recursive: true, force: true });
+  }
+});
+
+test('v2 validation still rejects an undocumented unit count mismatch', async () => {
+  const dataDir = await mkdtemp(join(tmpdir(), 'duo-unknown-source-mismatch-'));
+  try {
+    await writeSourceUnitMismatchData(dataDir, 'unknown-course');
+    const result = await runValidateDirectory(dataDir, ['--error-threshold', '0']);
+    assert.equal(result.code, 1);
+    assert.match(result.stderr, /unit totals differ from index \(70 vs 71\)/);
+  } finally {
+    await rm(dataDir, { recursive: true, force: true });
+  }
 });

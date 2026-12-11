@@ -1,0 +1,1704 @@
+{
+  "meta": {
+    "key": "chfja200",
+    "courseTitle": "Japanese → Chess",
+    "scrapedAt": "2026-12-11T03:04:19.002Z",
+    "sourceHash": "sha256:46e21cd687c9b31a",
+    "fromLang": "Japanese",
+    "toLang": "Chess",
+    "fromCode": "ja",
+    "toCode": "ch",
+    "level": null,
+    "levelShort": null,
+    "detailHref": "https://duolingodata.com/dat/chfja200.html",
+    "parserVersion": 4,
+    "indexUnitsCount": 200,
+    "indexLessonsCount": 1815,
+    "sourceSectionCounts": [
+      6,
+      26,
+      24,
+      24,
+      24,
+      48,
+      48
+    ],
+    "detailHrefHash": "sha256:a55a9bdaa17c5a49",
+    "scrapeWarnings": [
+      "Section sizes aligned with current course summary",
+      "Per-unit lesson counts estimated from course total"
+    ],
+    "schemaVersion": "2.0.0"
+  },
+  "totals": {
+    "sections": 7,
+    "activities": 1815,
+    "units": 200,
+    "estimated": true
+  },
+  "sections": [
+    {
+      "sectionIndex": 1,
+      "unitCount": 6,
+      "title": "ELO 200:",
+      "rawTitle": "ELO 200:",
+      "cefr": "",
+      "units": [
+        {
+          "sectionIndex": 1,
+          "unitIndex": 1,
+          "title": "駒を動かす",
+          "activityPattern": [],
+          "activities": 10,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 1,
+          "unitIndex": 2,
+          "title": "駒のキャプチャーと攻撃",
+          "activityPattern": [],
+          "activities": 10,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 1,
+          "unitIndex": 3,
+          "title": "駒を守る",
+          "activityPattern": [],
+          "activities": 10,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 1,
+          "unitIndex": 4,
+          "title": "チェック！キングを攻撃する",
+          "activityPattern": [],
+          "activities": 10,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 1,
+          "unitIndex": 5,
+          "title": "チェックメイト！ゲームで勝利する",
+          "activityPattern": [],
+          "activities": 10,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 1,
+          "unitIndex": 6,
+          "title": "最後まで対局を完了する",
+          "activityPattern": [],
+          "activities": 10,
+          "estimated": true
+        }
+      ]
+    },
+    {
+      "sectionIndex": 2,
+      "unitCount": 26,
+      "title": "ELO 500:",
+      "rawTitle": "ELO 500:",
+      "cefr": "",
+      "units": [
+        {
+          "sectionIndex": 2,
+          "unitIndex": 1,
+          "title": "駒の価値とキャプチャー",
+          "activityPattern": [],
+          "activities": 10,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 2,
+          "title": "安全なマスと攻撃",
+          "activityPattern": [],
+          "activities": 10,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 3,
+          "title": "オープニングの基本原則",
+          "activityPattern": [],
+          "activities": 10,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 4,
+          "title": "駒を守る",
+          "activityPattern": [],
+          "activities": 10,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 5,
+          "title": "クイーンメイトとラダーメイト",
+          "activityPattern": [],
+          "activities": 10,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 6,
+          "title": "イタリアンゲーム",
+          "activityPattern": [],
+          "activities": 10,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 7,
+          "title": "交換",
+          "activityPattern": [],
+          "activities": 10,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 8,
+          "title": "ポーンのルールとポーンレース",
+          "activityPattern": [],
+          "activities": 10,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 9,
+          "title": "フォーク",
+          "activityPattern": [],
+          "activities": 10,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 10,
+          "title": "メイトのパターン",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 11,
+          "title": "絶対ピン",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 12,
+          "title": "オープニングの後の計画",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 13,
+          "title": "序盤を続ける",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 14,
+          "title": "相対ピン",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 15,
+          "title": "スキュア",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 16,
+          "title": "サクリファイス",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 17,
+          "title": "ディスカバードアタック",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 18,
+          "title": "後方での手",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 19,
+          "title": "ハッピーピース",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 20,
+          "title": "バッテリー",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 21,
+          "title": "オープニングを終える",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 22,
+          "title": "キャプチャーを評価する",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 23,
+          "title": "チャンスを見つける",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 24,
+          "title": "タクティクスを見抜く",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 25,
+          "title": "メイトを防ぐ",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 26,
+          "title": "ダブルチェック",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        }
+      ]
+    },
+    {
+      "sectionIndex": 3,
+      "unitCount": 24,
+      "title": "ELO 800:",
+      "rawTitle": "ELO 800:",
+      "cefr": "",
+      "units": [
+        {
+          "sectionIndex": 3,
+          "unitIndex": 1,
+          "title": "ポーンとナイトのフォーク",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 3,
+          "unitIndex": 2,
+          "title": "チェックへの対応",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 3,
+          "unitIndex": 3,
+          "title": "キャスリングの障害",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 3,
+          "unitIndex": 4,
+          "title": "ゲームでピンを使う",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 3,
+          "unitIndex": 5,
+          "title": "効果的なポーンの指し方",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 3,
+          "unitIndex": 6,
+          "title": "基本のチェックメイト",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 3,
+          "unitIndex": 7,
+          "title": "ステイルメイトの罠",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 3,
+          "unitIndex": 8,
+          "title": "守り駒への攻撃",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 3,
+          "unitIndex": 9,
+          "title": "メイト回避のために駒を動かすか取る",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 3,
+          "unitIndex": 10,
+          "title": "守るかメイトをブロックする",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 3,
+          "unitIndex": 11,
+          "title": "ポーン構造",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 3,
+          "unitIndex": 12,
+          "title": "フォークを阻止する",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 3,
+          "unitIndex": 13,
+          "title": "ピンからの脱出",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 3,
+          "unitIndex": 14,
+          "title": "強制手",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 3,
+          "unitIndex": 15,
+          "title": "ディスカバードチェックとディスカバードアタック",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 3,
+          "unitIndex": 16,
+          "title": "弱点",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 3,
+          "unitIndex": 17,
+          "title": "オープンファイルとセミオープンファイル",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 3,
+          "unitIndex": 18,
+          "title": "ナイトとビショップを配置する",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 3,
+          "unitIndex": 19,
+          "title": "クイーンの活用",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 3,
+          "unitIndex": 20,
+          "title": "ポーンマジョリティとプロモーション",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 3,
+          "unitIndex": 21,
+          "title": "オポジション",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 3,
+          "unitIndex": 22,
+          "title": "ルーク対クイーン",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 3,
+          "unitIndex": 23,
+          "title": "トラップされたビショップとナイト",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 3,
+          "unitIndex": 24,
+          "title": "キャスリングしたキングに対するクイーンメイト",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        }
+      ]
+    },
+    {
+      "sectionIndex": 4,
+      "unitCount": 24,
+      "title": "ELO 1000:",
+      "rawTitle": "ELO 1000:",
+      "cefr": "",
+      "units": [
+        {
+          "sectionIndex": 4,
+          "unitIndex": 1,
+          "title": "干渉",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 4,
+          "unitIndex": 2,
+          "title": "高度なピン",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 4,
+          "unitIndex": 3,
+          "title": "キャプチャーの順序",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 4,
+          "unitIndex": 4,
+          "title": "チェス盤認識力",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 4,
+          "unitIndex": 5,
+          "title": "ディフレクション",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 4,
+          "unitIndex": 6,
+          "title": "よくあるエンドゲームをマスターする",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 4,
+          "unitIndex": 7,
+          "title": "守るための戦略",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 4,
+          "unitIndex": 8,
+          "title": "誘導",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 4,
+          "unitIndex": 9,
+          "title": "チェックメイトの回避",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 4,
+          "unitIndex": 10,
+          "title": "前進したポーン",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 4,
+          "unitIndex": 11,
+          "title": "チェックメイトを計画する",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 4,
+          "unitIndex": 12,
+          "title": "ツークツワンク",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 4,
+          "unitIndex": 13,
+          "title": "ファイルとランクへの攻撃",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 4,
+          "unitIndex": 14,
+          "title": "メイティングネット",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 4,
+          "unitIndex": 15,
+          "title": "サクリファイスの計画",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 4,
+          "unitIndex": 16,
+          "title": "弱いポーン",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 4,
+          "unitIndex": 17,
+          "title": "引き分け",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 4,
+          "unitIndex": 18,
+          "title": "バックランクメイト",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 4,
+          "unitIndex": 19,
+          "title": "斜め攻撃",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 4,
+          "unitIndex": 20,
+          "title": "優勢",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 4,
+          "unitIndex": 21,
+          "title": "閉じ込められた駒",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 4,
+          "unitIndex": 22,
+          "title": "ポーンのプロモーションをする",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 4,
+          "unitIndex": 23,
+          "title": "クリアランス",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 4,
+          "unitIndex": 24,
+          "title": "タクティクスを見抜く",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        }
+      ]
+    },
+    {
+      "sectionIndex": 5,
+      "unitCount": 24,
+      "title": "ELO 1100:",
+      "rawTitle": "ELO 1100:",
+      "cefr": "",
+      "units": [
+        {
+          "sectionIndex": 5,
+          "unitIndex": 1,
+          "title": "オポジション",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 5,
+          "unitIndex": 2,
+          "title": "ディスカバードチェック",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 5,
+          "unitIndex": 3,
+          "title": "ナイトによるチェックメイト",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 5,
+          "unitIndex": 4,
+          "title": "ルークを重ねることとアレヒンの銃",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 5,
+          "unitIndex": 5,
+          "title": "サクリファイス",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 5,
+          "unitIndex": 6,
+          "title": "パスポーン",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 5,
+          "unitIndex": 7,
+          "title": "駒を改良する",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 5,
+          "unitIndex": 8,
+          "title": "序盤の戦術",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 5,
+          "unitIndex": 9,
+          "title": "ルークとクイーンを活用する",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 5,
+          "unitIndex": 10,
+          "title": "ルークとビショップによるチェックメイト",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 5,
+          "unitIndex": 11,
+          "title": "ポーンレースとブレイクスルー",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 5,
+          "unitIndex": 12,
+          "title": "交換のタイミングを知る",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 5,
+          "unitIndex": 13,
+          "title": "ルークメイトをもっと",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 5,
+          "unitIndex": 14,
+          "title": "ビショップの攻撃",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 5,
+          "unitIndex": 15,
+          "title": "ポーンパワー",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 5,
+          "unitIndex": 16,
+          "title": "クイーンとビショップによるチェックメイト",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 5,
+          "unitIndex": 17,
+          "title": "クイーンフォーク",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 5,
+          "unitIndex": 18,
+          "title": "ショルダリングとツークツワンク",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 5,
+          "unitIndex": 19,
+          "title": "ビショップペアメイト",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 5,
+          "unitIndex": 20,
+          "title": "ポーンの列のルーク",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 5,
+          "unitIndex": 21,
+          "title": "キャスリング後のキングへの攻撃",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 5,
+          "unitIndex": 22,
+          "title": "ルークとナイトによるチェックメイト",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 5,
+          "unitIndex": 23,
+          "title": "干渉とツヴィッシェンツーク",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 5,
+          "unitIndex": 24,
+          "title": "マイナーピースによるチェックメイト",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        }
+      ]
+    },
+    {
+      "sectionIndex": 6,
+      "unitCount": 48,
+      "title": "ELO 1200:",
+      "rawTitle": "ELO 1200:",
+      "cefr": "",
+      "units": [
+        {
+          "sectionIndex": 6,
+          "unitIndex": 1,
+          "title": "オーバーロード",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 2,
+          "title": "キャスリングの戦略",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 3,
+          "title": "クイーンメイト",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 4,
+          "title": "カウンター攻撃",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 5,
+          "title": "ダブルアタック",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 6,
+          "title": "オープニングでのポーン攻撃",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 7,
+          "title": "エンドゲームにおけるキングの活動",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 8,
+          "title": "フォークを回避する",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 9,
+          "title": "ポーン構造",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 10,
+          "title": "ポーンの固定と突破",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 11,
+          "title": "ナイトとビショップの交換",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 12,
+          "title": "キャプチャー数を計算する",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 13,
+          "title": "ナイトによるチェックメイト",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 14,
+          "title": "見かけ上守られている駒",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 15,
+          "title": "アウトポストを作る",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 16,
+          "title": "中間手",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 17,
+          "title": "プロモーションの戦術",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 18,
+          "title": "昇格サクリファイス",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 19,
+          "title": "敵のキングをさらす",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 20,
+          "title": "積極的なキングの安全確保",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 21,
+          "title": "ナイトとポーンのエンドゲーム",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 22,
+          "title": "敵の脅威を察知する",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 23,
+          "title": "チェックメイトを見抜く力（昇格）",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 24,
+          "title": "戦術的なメイトの脅威",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 25,
+          "title": "スキュア",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 26,
+          "title": "後退する手",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 27,
+          "title": "ナイトと ビショップのフォーク",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 28,
+          "title": "ピン",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 29,
+          "title": "ピンからの脱出",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 30,
+          "title": "クイーンとビショップによるチェックメイト",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 31,
+          "title": "オーバーロード",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 32,
+          "title": "オペラメイト",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 33,
+          "title": "キャスリングを阻止する",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 34,
+          "title": "チェックを伴うツヴィッシェンツーク",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 35,
+          "title": "フックメイト",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 36,
+          "title": "名前のついたメイトを決めるのを防ぐ",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 37,
+          "title": "クイーンとルークによるフォーク",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 38,
+          "title": "持ち駒の価値を増やすためのディスカバードチェック",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 39,
+          "title": "ディスカバードチェックを避ける",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 40,
+          "title": "ポーンとキングのフォーク",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 41,
+          "title": "フォークを阻止する",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 42,
+          "title": "持ち駒の価値を狙うディスカバードアタック",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 43,
+          "title": "フォークするための誘導 I",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 44,
+          "title": "持ち駒の価値を狙ったディフレクション I",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 45,
+          "title": "ピンしたものにたまっている",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 46,
+          "title": "干渉",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 47,
+          "title": "ツークツワンク",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 48,
+          "title": "ロリズメイト",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        }
+      ]
+    },
+    {
+      "sectionIndex": 7,
+      "unitCount": 48,
+      "title": "ELO 1500:",
+      "rawTitle": "ELO 1500:",
+      "cefr": "",
+      "units": [
+        {
+          "sectionIndex": 7,
+          "unitIndex": 1,
+          "title": "逃げ場のない駒 1",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 2,
+          "title": "メイトを狙ったサクリファイス 1",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 3,
+          "title": "ディスカバードダブルチェック 1",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 4,
+          "title": "プロモーション向けのディフレクション",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 5,
+          "title": "ポーン構造を崩す",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 6,
+          "title": "誘導でフォークする 2",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 7,
+          "title": "相手が1手でメイトを決めるのを防げ",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 8,
+          "title": "チェックするか、メイトを決める？",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 9,
+          "title": "メイトを決めるための誘導",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 10,
+          "title": "バッテリー",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 11,
+          "title": "モーフィーズメイト",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 12,
+          "title": "ダブルアタック",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 13,
+          "title": "メイトを決めるためのディスカバードチェック",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 14,
+          "title": "ピンによるメイト",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 15,
+          "title": "遠くからメイトを決められるのを防ぐ",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 16,
+          "title": "クリアランス",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 17,
+          "title": "ルークとナイトによるチェックメイト",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 18,
+          "title": "弱いポーン",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 19,
+          "title": "ルーク1個によるメイト",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 20,
+          "title": "相手が2手でメイトを決めるのを防ぐ 1",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 21,
+          "title": "ビショップとナイトによるメイト",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 22,
+          "title": "ブラインドスワインメイト",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 23,
+          "title": "パスポーンを止める",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 24,
+          "title": "バッテリーメイト",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 25,
+          "title": "持ち駒の価値獲得のためのディフレクション 2",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 26,
+          "title": "メイトを狙ったサクリファイス 2",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 27,
+          "title": "相手が2手でメイトを決めるのを防ぐ II",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 28,
+          "title": "メイトを決めるためのディフレクション",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 29,
+          "title": "ビショップのアシストによるメイト",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 30,
+          "title": "ディスカバードダブルチェック 2",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 31,
+          "title": "エポーレットメイト",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 32,
+          "title": "キングを危険にさらす",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 33,
+          "title": "グレコズメイト",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 34,
+          "title": "促進",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 35,
+          "title": "平行に並んだビショップでメイトを決める",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 36,
+          "title": "誘導スキュア",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 37,
+          "title": "ボーデンズメイト",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 38,
+          "title": "閉じ込められた駒2",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 39,
+          "title": "窒息メイト",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 40,
+          "title": "クイーンメイトを締めくくる",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 41,
+          "title": "サクリファイスを交換する",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 42,
+          "title": "ダブテイルメイト",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 43,
+          "title": "クイーンとナイトによるチェックメイト",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 44,
+          "title": "エンドゲームでのフォーク",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 45,
+          "title": "3手でメイトを決める 1",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 46,
+          "title": "プロモーション用のフォーク",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 47,
+          "title": "3手でメイトを決める2",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 48,
+          "title": "プロモーションのフォーク",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        }
+      ]
+    }
+  ]
+}

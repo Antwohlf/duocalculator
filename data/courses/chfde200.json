@@ -1,0 +1,1706 @@
+{
+  "meta": {
+    "key": "chfde200",
+    "courseTitle": "German → Chess",
+    "scrapedAt": "2026-12-11T03:04:19.002Z",
+    "sourceHash": "sha256:db19e7a2b3356caa",
+    "fromLang": "German",
+    "toLang": "Chess",
+    "fromCode": "de",
+    "toCode": "ch",
+    "level": null,
+    "levelShort": null,
+    "detailHref": "https://duolingodata.com/dat/chfde200.html",
+    "parserVersion": 4,
+    "indexUnitsCount": 200,
+    "indexLessonsCount": 1816,
+    "sourceSectionCounts": [
+      6,
+      26,
+      24,
+      24,
+      24,
+      48,
+      48
+    ],
+    "detailHrefHash": "sha256:42745417dd69d2eb",
+    "scrapeWarnings": [
+      "Section sizes aligned with current course summary",
+      "Section 6 has missing unit details",
+      "Section 7 has missing unit details",
+      "Per-unit lesson counts estimated from course total"
+    ],
+    "schemaVersion": "2.0.0"
+  },
+  "totals": {
+    "sections": 7,
+    "activities": 1816,
+    "units": 200,
+    "estimated": true
+  },
+  "sections": [
+    {
+      "sectionIndex": 1,
+      "unitCount": 6,
+      "title": "ELO 200:",
+      "rawTitle": "ELO 200:",
+      "cefr": "",
+      "units": [
+        {
+          "sectionIndex": 1,
+          "unitIndex": 1,
+          "title": "Ziehe deine Figuren",
+          "activityPattern": [],
+          "activities": 10,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 1,
+          "unitIndex": 2,
+          "title": "Schlage und greife an",
+          "activityPattern": [],
+          "activities": 10,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 1,
+          "unitIndex": 3,
+          "title": "Verteidigung der Figuren",
+          "activityPattern": [],
+          "activities": 10,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 1,
+          "unitIndex": 4,
+          "title": "Schach! Greife den König an",
+          "activityPattern": [],
+          "activities": 10,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 1,
+          "unitIndex": 5,
+          "title": "Schachmatt! Gewinne die Partie",
+          "activityPattern": [],
+          "activities": 10,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 1,
+          "unitIndex": 6,
+          "title": "Spiel eine vollständige Partie",
+          "activityPattern": [],
+          "activities": 10,
+          "estimated": true
+        }
+      ]
+    },
+    {
+      "sectionIndex": 2,
+      "unitCount": 26,
+      "title": "ELO 500:",
+      "rawTitle": "ELO 500:",
+      "cefr": "",
+      "units": [
+        {
+          "sectionIndex": 2,
+          "unitIndex": 1,
+          "title": "Figurenwert und Schlagmöglichkeiten",
+          "activityPattern": [],
+          "activities": 10,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 2,
+          "title": "Sichere Felder und Angriffe",
+          "activityPattern": [],
+          "activities": 10,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 3,
+          "title": "Eröffnungsprinzipien",
+          "activityPattern": [],
+          "activities": 10,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 4,
+          "title": "Verteidigung der Figuren",
+          "activityPattern": [],
+          "activities": 10,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 5,
+          "title": "Damenmatt und Treppenmatt",
+          "activityPattern": [],
+          "activities": 10,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 6,
+          "title": "Die Italienische Eröffnung",
+          "activityPattern": [],
+          "activities": 10,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 7,
+          "title": "Abtausch",
+          "activityPattern": [],
+          "activities": 10,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 8,
+          "title": "Regeln für den Bauern und Bauernrennen",
+          "activityPattern": [],
+          "activities": 10,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 9,
+          "title": "Gabeln",
+          "activityPattern": [],
+          "activities": 10,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 10,
+          "title": "Schachmatt-Muster",
+          "activityPattern": [],
+          "activities": 10,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 11,
+          "title": "Absolute Fesselungen",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 12,
+          "title": "Pläne nach der Eröffnung",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 13,
+          "title": "Setze deine Eröffnung fort",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 14,
+          "title": "Relative Fesselungen",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 15,
+          "title": "Spieße",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 16,
+          "title": "Opfere",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 17,
+          "title": "Abzugsangriffe",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 18,
+          "title": "Rückwärts ziehen",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 19,
+          "title": "„Glückliche“ Figuren",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 20,
+          "title": "Batterie",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 21,
+          "title": "Die Eröffnung abschließen",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 22,
+          "title": "Bewertung des Schlagens von Figuren",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 23,
+          "title": "Gelegenheiten erkennen",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 24,
+          "title": "Das Erkennen von Taktiken",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 25,
+          "title": "Matt vermeiden",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 2,
+          "unitIndex": 26,
+          "title": "Doppelschach",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        }
+      ]
+    },
+    {
+      "sectionIndex": 3,
+      "unitCount": 24,
+      "title": "ELO 800:",
+      "rawTitle": "ELO 800:",
+      "cefr": "",
+      "units": [
+        {
+          "sectionIndex": 3,
+          "unitIndex": 1,
+          "title": "Bauern- und Springergabeln",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 3,
+          "unitIndex": 2,
+          "title": "Auf Schachzüge antworten",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 3,
+          "unitIndex": 3,
+          "title": "Hindernisse beim Rochieren",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 3,
+          "unitIndex": 4,
+          "title": "Fesselungen im Spiel einsetzen",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 3,
+          "unitIndex": 5,
+          "title": "Effektives Bauernspiel",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 3,
+          "unitIndex": 6,
+          "title": "Grundlegende Schachmatt-Taktiken",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 3,
+          "unitIndex": 7,
+          "title": "Pattfallen",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 3,
+          "unitIndex": 8,
+          "title": "Verteidiger angreifen",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 3,
+          "unitIndex": 9,
+          "title": "Ziehen oder schlagen, um das Schachmatt zu verhindern",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 3,
+          "unitIndex": 10,
+          "title": "Schachmatt verhindern durch Verteidigen oder Abblocken",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 3,
+          "unitIndex": 11,
+          "title": "Bauernstruktur",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 3,
+          "unitIndex": 12,
+          "title": "Gabeln verhindern",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 3,
+          "unitIndex": 13,
+          "title": "Hebe Fesselungen auf",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 3,
+          "unitIndex": 14,
+          "title": "Erzwungene Züge",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 3,
+          "unitIndex": 15,
+          "title": "Abzugsschach und Abzugsangriffe",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 3,
+          "unitIndex": 16,
+          "title": "Schwächen",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 3,
+          "unitIndex": 17,
+          "title": "Offene und halboffene Linien",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 3,
+          "unitIndex": 18,
+          "title": "Das Platzieren von Springer und Läufer",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 3,
+          "unitIndex": 19,
+          "title": "Verwendung deiner Dame",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 3,
+          "unitIndex": 20,
+          "title": "Bauernmehrheiten und Umwandlung",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 3,
+          "unitIndex": 21,
+          "title": "Opposition",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 3,
+          "unitIndex": 22,
+          "title": "Turm gegen Dame",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 3,
+          "unitIndex": 23,
+          "title": "Läufer und Springer in der Falle.",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 3,
+          "unitIndex": 24,
+          "title": "Die Dame setzt einen rochierten König matt.",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        }
+      ]
+    },
+    {
+      "sectionIndex": 4,
+      "unitCount": 24,
+      "title": "ELO 1000:",
+      "rawTitle": "ELO 1000:",
+      "cefr": "",
+      "units": [
+        {
+          "sectionIndex": 4,
+          "unitIndex": 1,
+          "title": "Interferenz",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 4,
+          "unitIndex": 2,
+          "title": "Die Fesselung für Fortgeschrittene",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 4,
+          "unitIndex": 3,
+          "title": "Reihenfolge des Schlagens",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 4,
+          "unitIndex": 4,
+          "title": "Schachbrettübersicht",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 4,
+          "unitIndex": 5,
+          "title": "Ablenkung",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 4,
+          "unitIndex": 6,
+          "title": "Meistere häufige Endspiele",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 4,
+          "unitIndex": 7,
+          "title": "Verteidigungsstrategie",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 4,
+          "unitIndex": 8,
+          "title": "Anziehung",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 4,
+          "unitIndex": 9,
+          "title": "Mattvermeidung",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 4,
+          "unitIndex": 10,
+          "title": "Vorgerückte Bauern",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 4,
+          "unitIndex": 11,
+          "title": "Matt planen",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 4,
+          "unitIndex": 12,
+          "title": "Zugzwang",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 4,
+          "unitIndex": 13,
+          "title": "Linien- und Reihenangriffe",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 4,
+          "unitIndex": 14,
+          "title": "Mattnetz",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 4,
+          "unitIndex": 15,
+          "title": "Opfer planen",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 4,
+          "unitIndex": 16,
+          "title": "Schwache Bauern",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 4,
+          "unitIndex": 17,
+          "title": "REMIS",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 4,
+          "unitIndex": 18,
+          "title": "Grundreihenmatts",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 4,
+          "unitIndex": 19,
+          "title": "Diagonale Angriffe",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 4,
+          "unitIndex": 20,
+          "title": "Vorteile",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 4,
+          "unitIndex": 21,
+          "title": "Gefangene Figuren",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 4,
+          "unitIndex": 22,
+          "title": "Umwandlung von Bauern",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 4,
+          "unitIndex": 23,
+          "title": "Räumung",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 4,
+          "unitIndex": 24,
+          "title": "Das Erkennen von Taktiken",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        }
+      ]
+    },
+    {
+      "sectionIndex": 5,
+      "unitCount": 24,
+      "title": "ELO 1100:",
+      "rawTitle": "ELO 1100:",
+      "cefr": "",
+      "units": [
+        {
+          "sectionIndex": 5,
+          "unitIndex": 1,
+          "title": "Opposition",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 5,
+          "unitIndex": 2,
+          "title": "Abzugsschach",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 5,
+          "unitIndex": 3,
+          "title": "Springer setzt Matt",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 5,
+          "unitIndex": 4,
+          "title": "Doppelte Türme und Aljechins Geschütz",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 5,
+          "unitIndex": 5,
+          "title": "Opfer",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 5,
+          "unitIndex": 6,
+          "title": "Freibauern",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 5,
+          "unitIndex": 7,
+          "title": "Verbessere deine Figuren",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 5,
+          "unitIndex": 8,
+          "title": "Taktiken im frühen Spiel",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 5,
+          "unitIndex": 9,
+          "title": "Verbessere deine Türme und deine Dame",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 5,
+          "unitIndex": 10,
+          "title": "Turm- und Läufermatt",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 5,
+          "unitIndex": 11,
+          "title": "Bauernrennen und Durchbrüche",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 5,
+          "unitIndex": 12,
+          "title": "Wisse, wann du tauschen solltest",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 5,
+          "unitIndex": 13,
+          "title": "Mehr Turm-Matts",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 5,
+          "unitIndex": 14,
+          "title": "Läufer greift an",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 5,
+          "unitIndex": 15,
+          "title": "Bauernstärke",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 5,
+          "unitIndex": 16,
+          "title": "Damen- und Läufermatt",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 5,
+          "unitIndex": 17,
+          "title": "Gabel mit der Dame",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 5,
+          "unitIndex": 18,
+          "title": "Schultern und Zugzwang",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 5,
+          "unitIndex": 19,
+          "title": "Läuferpaar setzt matt",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 5,
+          "unitIndex": 20,
+          "title": "Türme auf der Bauernreihe",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 5,
+          "unitIndex": 21,
+          "title": "Angriffe auf einen rochierten König",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 5,
+          "unitIndex": 22,
+          "title": "Turm und Springer setzen Schachmatt",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 5,
+          "unitIndex": 23,
+          "title": "Interferenz und Zwischenzug",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 5,
+          "unitIndex": 24,
+          "title": "Leichtfigur-Matt",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        }
+      ]
+    },
+    {
+      "sectionIndex": 6,
+      "unitCount": 48,
+      "title": "ELO 1200:",
+      "rawTitle": "ELO 1200:",
+      "cefr": "",
+      "units": [
+        {
+          "sectionIndex": 6,
+          "unitIndex": 1,
+          "title": "Unit 1 (details unavailable)",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 2,
+          "title": "Unit 2 (details unavailable)",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 3,
+          "title": "Unit 3 (details unavailable)",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 4,
+          "title": "Unit 4 (details unavailable)",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 5,
+          "title": "Unit 5 (details unavailable)",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 6,
+          "title": "Unit 6 (details unavailable)",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 7,
+          "title": "Unit 7 (details unavailable)",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 8,
+          "title": "Unit 8 (details unavailable)",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 9,
+          "title": "Unit 9 (details unavailable)",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 10,
+          "title": "Unit 10 (details unavailable)",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 11,
+          "title": "Unit 11 (details unavailable)",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 12,
+          "title": "Unit 12 (details unavailable)",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 13,
+          "title": "Unit 13 (details unavailable)",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 14,
+          "title": "Unit 14 (details unavailable)",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 15,
+          "title": "Vorposten schaffen",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 16,
+          "title": "Zwischenzüge",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 17,
+          "title": "Promotionstaktiken",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 18,
+          "title": "Opfer für Fortgeschrittene",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 19,
+          "title": "Entblöße den gegnerischen König",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 20,
+          "title": "Proaktive Königssicherheit",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 21,
+          "title": "Springer- und Bauern-Endspiele",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 22,
+          "title": "Feindliche Bedrohungen entdecken",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 23,
+          "title": "Fortgeschrittene Schachmatt-Erkennung",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 24,
+          "title": "Taktische Drohungen zum Mattsetzen",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 25,
+          "title": "Spieße",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 26,
+          "title": "Zurückziehende Züge",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 27,
+          "title": "Springer- und Läufergabeln",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 28,
+          "title": "fesseln",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 29,
+          "title": "Hebe Fesselungen auf",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 30,
+          "title": "Damen- und Läufermatt",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 31,
+          "title": "Die Überlastung",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 32,
+          "title": "Opernmatt",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 33,
+          "title": "Verhindern der Rochade",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 34,
+          "title": "Zwischenzug mit Schach",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 35,
+          "title": "Hakenmatt",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 36,
+          "title": "Verhindern eines benannten Mattsetzens",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 37,
+          "title": "Gabeln mit Dame und Turm",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 38,
+          "title": "Das Abzugsschach zum Materialgewinn",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 39,
+          "title": "Vermeide Abzugsschach",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 40,
+          "title": "Bauern- und Königsgabeln",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 41,
+          "title": "Gabeln verhindern",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 42,
+          "title": "Abzugsangriff zum Materialgewinn",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 43,
+          "title": "Hineinziehung in die Gabel I",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 44,
+          "title": "Ablenkung für Material I",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 45,
+          "title": "Druck auf die gefesselte Figur aufbauen",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 46,
+          "title": "Interferenz",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 47,
+          "title": "Zugzwang",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 6,
+          "unitIndex": 48,
+          "title": "Lollis Matt",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        }
+      ]
+    },
+    {
+      "sectionIndex": 7,
+      "unitCount": 48,
+      "title": "ELO 1500:",
+      "rawTitle": "ELO 1500:",
+      "cefr": "",
+      "units": [
+        {
+          "sectionIndex": 7,
+          "unitIndex": 1,
+          "title": "Unit 1 (details unavailable)",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 2,
+          "title": "Unit 2 (details unavailable)",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 3,
+          "title": "Unit 3 (details unavailable)",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 4,
+          "title": "Unit 4 (details unavailable)",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 5,
+          "title": "Unit 5 (details unavailable)",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 6,
+          "title": "Unit 6 (details unavailable)",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 7,
+          "title": "Unit 7 (details unavailable)",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 8,
+          "title": "Unit 8 (details unavailable)",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 9,
+          "title": "Unit 9 (details unavailable)",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 10,
+          "title": "Unit 10 (details unavailable)",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 11,
+          "title": "Unit 11 (details unavailable)",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 12,
+          "title": "Unit 12 (details unavailable)",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 13,
+          "title": "Unit 13 (details unavailable)",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 14,
+          "title": "Unit 14 (details unavailable)",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 15,
+          "title": "Verhindere Mattsetzen aus der Ferne",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 16,
+          "title": "Räumung",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 17,
+          "title": "Turm und Springer setzen Schachmatt",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 18,
+          "title": "Schwache Bauern",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 19,
+          "title": "Ein-Turm-Matt",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 20,
+          "title": "Mattsetzen in 2 Zügen verhindern – Teil 1",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 21,
+          "title": "Mit Läufer und Springer mattsetzen",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 22,
+          "title": "Blindes Schweinematt",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 23,
+          "title": "Einen Freibauern einholen",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 24,
+          "title": "Batteriematts",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 25,
+          "title": "Ablenkung für Material II",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 26,
+          "title": "Opfer zum Mattsetzen – Teil 2",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 27,
+          "title": "Mattsetzen in zwei Zügen verhindern – Teil 2",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 28,
+          "title": "Ablenkung zum Mattsetzen",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 29,
+          "title": "Vom Läufer unterstütztes Schachmatt",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 30,
+          "title": "Das Abzugs-Doppelschach: Teil 2",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 31,
+          "title": "Epauletten-Matt",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 32,
+          "title": "Freilegen des Königs",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 33,
+          "title": "Grecos Matt",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 34,
+          "title": "Förderung",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 35,
+          "title": "Mit parallelen Läufern mattsetzen",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 36,
+          "title": "Hineinziehungsspieß",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 37,
+          "title": "Bodens Matt",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 38,
+          "title": "Gefangene Figuren II",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 39,
+          "title": "Erstickungsmatt",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 40,
+          "title": "Das direkte Damenmatt",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 41,
+          "title": "Abtauschopfer",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 42,
+          "title": "Schwalbenschwanzmatt",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 43,
+          "title": "Die Dame und der Springer setzen Schachmatt",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 44,
+          "title": "Gabeln im Endspiel",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 45,
+          "title": "Mattsetzen in 3 Zügen – Teil 1",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 46,
+          "title": "Umwandlungsgabel",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 47,
+          "title": "In drei Zügen mattsetzen – Teil 2",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        },
+        {
+          "sectionIndex": 7,
+          "unitIndex": 48,
+          "title": "Umwandlungsgabeln",
+          "activityPattern": [],
+          "activities": 9,
+          "estimated": true
+        }
+      ]
+    }
+  ]
+}

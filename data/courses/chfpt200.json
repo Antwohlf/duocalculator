@@ -2,7 +2,7 @@
   "meta": {
     "key": "chfpt200",
     "courseTitle": "Portuguese → Chess",
-    "scrapedAt": "2026-11-29T19:27:35.463Z",
+    "scrapedAt": "2026-12-11T03:04:19.002Z",
     "sourceHash": "sha256:8714c0690d6861ee",
     "fromLang": "Portuguese",
     "toLang": "Chess",
@@ -13,7 +13,7 @@
     "detailHref": "https://duolingodata.com/dat/chfpt200.html",
     "parserVersion": 4,
     "indexUnitsCount": 200,
-    "indexLessonsCount": 1818,
+    "indexLessonsCount": 1816,
     "sourceSectionCounts": [
       6,
       26,
@@ -32,7 +32,7 @@
   },
   "totals": {
     "sections": 7,
-    "activities": 1818,
+    "activities": 1816,
     "units": 200,
     "estimated": true
   },
@@ -186,7 +186,7 @@
           "unitIndex": 11,
           "title": "As cravadas absolutas",
           "activityPattern": [],
-          "activities": 10,
+          "activities": 9,
           "estimated": true
         },
         {
@@ -194,7 +194,7 @@
           "unitIndex": 12,
           "title": "Planos após a abertura",
           "activityPattern": [],
-          "activities": 10,
+          "activities": 9,
           "estimated": true
         },
         {

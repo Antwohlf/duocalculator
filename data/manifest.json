@@ -1,15 +1,15 @@
 {
   "version": "1.0.0",
   "schemaVersion": "2.0.0",
-  "scrapedAt": "2026-11-29T19:27:35.463Z",
-  "scrapedAtUnix": 1795980455,
-  "lastSuccessfulScrape": "2026-11-29T19:27:35.463Z",
-  "lastAttemptedScrape": "2026-11-29T19:27:35.463Z",
-  "scrapeDurationMs": 149669,
+  "scrapedAt": "2026-12-11T03:04:19.002Z",
+  "scrapedAtUnix": 1796958259,
+  "lastSuccessfulScrape": "2026-12-11T03:04:19.002Z",
+  "lastAttemptedScrape": "2026-12-11T03:04:19.002Z",
+  "scrapeDurationMs": 151909,
   "courseCount": 313,
-  "detailCount": 297,
+  "detailCount": 302,
   "failedCourses": [],
-  "checksum": "sha256:721056b66acf15da",
+  "checksum": "sha256:accb11fa3ac517d5",
   "source": "https://duolingodata.com/",
-  "nextUpdate": "2026-12-06T03:00:00.000Z"
+  "nextUpdate": "2026-12-13T03:00:00.000Z"
 }

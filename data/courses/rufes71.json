@@ -1,27 +1,22 @@
 {
   "meta": {
-    "key": "rufes70v2",
+    "key": "rufes71",
     "courseTitle": "Spanish → Russian",
-    "scrapedAt": "2026-11-29T19:27:35.463Z",
-    "sourceHash": "sha256:e390479e1cc7f68e",
+    "scrapedAt": "2026-12-11T03:04:19.002Z",
+    "sourceHash": "sha256:1b4a1d638ca07cb6",
     "fromLang": "Spanish",
     "toLang": "Russian",
     "fromCode": "es",
     "toCode": "ru",
     "level": "CEFR A1",
     "levelShort": "A1",
-    "detailHref": "https://duolingodata.com/dat/rufes70v2.html",
+    "detailHref": "https://duolingodata.com/dat/rufes71.html",
     "parserVersion": 4,
-    "indexUnitsCount": 70,
+    "indexUnitsCount": 71,
     "indexLessonsCount": 1196,
-    "sourceSectionCounts": [
-      9,
-      30,
-      31
-    ],
-    "detailHrefHash": "sha256:5e0810d4a3430f4d",
+    "sourceSectionCounts": null,
+    "detailHrefHash": "sha256:cc69ceac1b036008",
     "scrapeWarnings": [
-      "Section sizes aligned with current course summary",
       "Per-unit lesson counts estimated from course total"
     ],
     "schemaVersion": "2.0.0"
@@ -44,52 +39,31 @@
           "sectionIndex": 1,
           "unitIndex": 1,
           "title": "Reconoce palabras básicas",
-          "activityPattern": [
-            6,
-            6,
-            3,
-            1
-          ],
-          "activities": 16,
+          "activityPattern": [],
+          "activities": 18,
           "estimated": true
         },
         {
           "sectionIndex": 1,
           "unitIndex": 2,
           "title": "Usa frases útiles",
-          "activityPattern": [
-            5,
-            5,
-            2,
-            1
-          ],
-          "activities": 13,
+          "activityPattern": [],
+          "activities": 18,
           "estimated": true
         },
         {
           "sectionIndex": 1,
           "unitIndex": 3,
           "title": "Usa expresiones de cortesía",
-          "activityPattern": [
-            5,
-            5,
-            2,
-            1
-          ],
-          "activities": 13,
+          "activityPattern": [],
+          "activities": 18,
           "estimated": true
         },
         {
           "sectionIndex": 1,
           "unitIndex": 4,
           "title": "Indica pertenencia",
-          "activityPattern": [
-            6,
-            6,
-            2,
-            3,
-            1
-          ],
+          "activityPattern": [],
           "activities": 18,
           "estimated": true
         },
@@ -97,70 +71,40 @@
           "sectionIndex": 1,
           "unitIndex": 5,
           "title": "Saluda y preséntate",
-          "activityPattern": [
-            4,
-            4,
-            2,
-            2,
-            1
-          ],
-          "activities": 13,
+          "activityPattern": [],
+          "activities": 18,
           "estimated": true
         },
         {
           "sectionIndex": 1,
           "unitIndex": 6,
           "title": "Usa los plurales",
-          "activityPattern": [
-            5,
-            5,
-            2,
-            2,
-            1
-          ],
-          "activities": 15,
+          "activityPattern": [],
+          "activities": 18,
           "estimated": true
         },
         {
           "sectionIndex": 1,
           "unitIndex": 7,
           "title": "Indica la posición de objetos",
-          "activityPattern": [
-            5,
-            5,
-            2,
-            2,
-            1
-          ],
-          "activities": 15,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 1,
           "unitIndex": 8,
           "title": "Describe animales",
-          "activityPattern": [
-            4,
-            4,
-            2,
-            2,
-            1
-          ],
-          "activities": 13,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 1,
           "unitIndex": 9,
-          "title": "Usa el caso genitivo",
-          "activityPattern": [
-            6,
-            6,
-            2,
-            3,
-            1
-          ],
-          "activities": 18,
+          "title": "Habla de posesión",
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         }
       ]
@@ -168,428 +112,248 @@
     {
       "sectionIndex": 2,
       "unitCount": 30,
-      "title": "MCER A1:",
-      "rawTitle": "MCER A1:",
+      "title": ":",
+      "rawTitle": "CEFR A1:",
       "cefr": "A1",
       "units": [
         {
           "sectionIndex": 2,
           "unitIndex": 1,
           "title": "Usa adjetivos posesivos",
-          "activityPattern": [
-            5,
-            5,
-            2,
-            2,
-            1
-          ],
-          "activities": 15,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 2,
           "title": "Habla de cantidades",
-          "activityPattern": [
-            2,
-            2,
-            3,
-            1,
-            1
-          ],
-          "activities": 10,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 3,
           "title": "Usa el objeto directo",
-          "activityPattern": [
-            5,
-            5,
-            3,
-            2,
-            1
-          ],
-          "activities": 16,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 4,
           "title": "Usa el tiempo presente",
-          "activityPattern": [
-            8,
-            8,
-            3,
-            4,
-            1
-          ],
-          "activities": 24,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 5,
           "title": "Usa los infinitivos",
-          "activityPattern": [
-            4,
-            4,
-            3,
-            2,
-            1
-          ],
-          "activities": 14,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 6,
           "title": "Sigue una receta",
-          "activityPattern": [
-            5,
-            5,
-            3,
-            2,
-            1
-          ],
-          "activities": 16,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 7,
           "title": "Describe personas",
-          "activityPattern": [
-            5,
-            5,
-            3,
-            2,
-            1
-          ],
-          "activities": 16,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 8,
           "title": "Usa conjunciones",
-          "activityPattern": [
-            2,
-            2,
-            3,
-            1,
-            1
-          ],
-          "activities": 10,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 9,
           "title": "Describe lugares",
-          "activityPattern": [
-            3,
-            3,
-            3,
-            1,
-            1
-          ],
-          "activities": 11,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 10,
           "title": "Haz preguntas",
-          "activityPattern": [
-            4,
-            4,
-            3,
-            2,
-            1
-          ],
-          "activities": 14,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 11,
           "title": "Habla de profesiones",
-          "activityPattern": [
-            3,
-            3,
-            3,
-            1,
-            1
-          ],
-          "activities": 11,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 12,
           "title": "Pide y da indicaciones",
-          "activityPattern": [
-            7,
-            7,
-            3,
-            3,
-            1
-          ],
-          "activities": 21,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 13,
           "title": "Habla de viajes",
-          "activityPattern": [
-            5,
-            5,
-            3,
-            2,
-            1
-          ],
-          "activities": 16,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 14,
           "title": "Usa el tiempo presente",
-          "activityPattern": [
-            8,
-            8,
-            3,
-            4,
-            1
-          ],
-          "activities": 24,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 15,
           "title": "Usa números del 1 al 20",
-          "activityPattern": [
-            9,
-            9,
-            3,
-            4,
-            1
-          ],
-          "activities": 26,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 16,
           "title": "Describe a tu familia",
-          "activityPattern": [
-            5,
-            5,
-            3,
-            2,
-            1
-          ],
-          "activities": 16,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 17,
           "title": "Describe relaciones",
-          "activityPattern": [
-            6,
-            6,
-            3,
-            3,
-            1
-          ],
-          "activities": 19,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 18,
           "title": "Describe el clima",
-          "activityPattern": [
-            6,
-            6,
-            3,
-            3,
-            1
-          ],
-          "activities": 19,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 19,
           "title": "Habla de deportes",
-          "activityPattern": [
-            4,
-            4,
-            3,
-            2,
-            1
-          ],
-          "activities": 14,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 20,
           "title": "Haz descripciones",
-          "activityPattern": [
-            10,
-            10,
-            3,
-            5,
-            1
-          ],
-          "activities": 28,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 21,
           "title": "Habla del pasado",
-          "activityPattern": [
-            7,
-            7,
-            3,
-            3,
-            1
-          ],
-          "activities": 21,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 22,
           "title": "Realiza compras",
-          "activityPattern": [
-            6,
-            6,
-            3,
-            3,
-            1
-          ],
-          "activities": 19,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 23,
-          "title": "Usa el caso dativo",
-          "activityPattern": [
-            8,
-            8,
-            3,
-            4,
-            1
-          ],
-          "activities": 24,
+          "title": "Usa el objeto indirecto",
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 24,
           "title": "Mantén una charla",
-          "activityPattern": [
-            3,
-            3,
-            3,
-            1,
-            1
-          ],
-          "activities": 11,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 25,
           "title": "Cuenta qué has hecho",
-          "activityPattern": [
-            7,
-            7,
-            3,
-            3,
-            1
-          ],
-          "activities": 21,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 26,
           "title": "Usa el caso instrumental",
-          "activityPattern": [
-            8,
-            8,
-            3,
-            4,
-            1
-          ],
-          "activities": 24,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 27,
           "title": "Describe síntomas",
-          "activityPattern": [
-            6,
-            6,
-            3,
-            3,
-            1
-          ],
-          "activities": 19,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 28,
           "title": "Haz descripciones",
-          "activityPattern": [
-            6,
-            6,
-            3,
-            3,
-            1
-          ],
-          "activities": 19,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 29,
           "title": "Describe objetos",
-          "activityPattern": [
-            8,
-            8,
-            3,
-            4,
-            1
-          ],
-          "activities": 24,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 2,
           "unitIndex": 30,
           "title": "Expresa estados de ánimo",
-          "activityPattern": [
-            6,
-            6,
-            3,
-            3,
-            1
-          ],
-          "activities": 19,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         }
       ]
@@ -597,442 +361,256 @@
     {
       "sectionIndex": 3,
       "unitCount": 31,
-      "title": "MCER A1:",
-      "rawTitle": "MCER A1:",
+      "title": ":",
+      "rawTitle": "CEFR A1:",
       "cefr": "A1",
       "units": [
         {
           "sectionIndex": 3,
           "unitIndex": 1,
           "title": "Habla de tus estudios",
-          "activityPattern": [
-            10,
-            10,
-            3,
-            5,
-            1
-          ],
-          "activities": 28,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 2,
           "title": "Habla de viajes",
-          "activityPattern": [
-            6,
-            6,
-            3,
-            3,
-            1
-          ],
-          "activities": 19,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 3,
           "title": "Describe tu casa",
-          "activityPattern": [
-            7,
-            7,
-            3,
-            3,
-            1
-          ],
-          "activities": 21,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 4,
           "title": "Usa verbos pronominales",
-          "activityPattern": [
-            6,
-            6,
-            3,
-            3,
-            1
-          ],
-          "activities": 19,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 5,
           "title": "Habla de la vida diaria",
-          "activityPattern": [
-            5,
-            5,
-            3,
-            2,
-            1
-          ],
-          "activities": 16,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 6,
           "title": "Usa el imperativo",
-          "activityPattern": [
-            3,
-            3,
-            3,
-            1,
-            1
-          ],
-          "activities": 11,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 7,
           "title": "Habla de transporte",
-          "activityPattern": [
-            7,
-            7,
-            3,
-            3,
-            1
-          ],
-          "activities": 21,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 8,
           "title": "Describe una ciudad",
-          "activityPattern": [
-            6,
-            6,
-            3,
-            3,
-            1
-          ],
-          "activities": 19,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 9,
           "title": "Da instrucciones",
-          "activityPattern": [
-            6,
-            6,
-            3,
-            3,
-            1
-          ],
-          "activities": 19,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 10,
           "title": "Usa pronombres indefinidos",
-          "activityPattern": [
-            4,
-            4,
-            3,
-            2,
-            1
-          ],
-          "activities": 14,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 11,
           "title": "Habla de tecnología",
-          "activityPattern": [
-            8,
-            8,
-            3,
-            4,
-            1
-          ],
-          "activities": 24,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 12,
           "title": "Habla del futuro",
-          "activityPattern": [
-            5,
-            5,
-            3,
-            2,
-            1
-          ],
-          "activities": 16,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 13,
           "title": "Habla del trabajo",
-          "activityPattern": [
-            6,
-            6,
-            3,
-            3,
-            1
-          ],
-          "activities": 19,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 14,
           "title": "Indica la posición de objetos",
-          "activityPattern": [
-            4,
-            4,
-            3,
-            2,
-            1
-          ],
-          "activities": 14,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 15,
           "title": "Expresa preferencias",
-          "activityPattern": [
-            7,
-            7,
-            3,
-            3,
-            1
-          ],
-          "activities": 21,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 16,
           "title": "Elabora un argumento",
-          "activityPattern": [
-            5,
-            5,
-            3,
-            2,
-            1
-          ],
-          "activities": 16,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 17,
           "title": "Haz planes con amigos",
-          "activityPattern": [
-            4,
-            4,
-            3,
-            2,
-            1
-          ],
-          "activities": 14,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 18,
           "title": "Usa el tiempo futuro",
-          "activityPattern": [
-            4,
-            4,
-            3,
-            2,
-            1
-          ],
-          "activities": 14,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 19,
           "title": "Describe medios de transporte",
-          "activityPattern": [
-            4,
-            4,
-            3,
-            2,
-            1
-          ],
-          "activities": 14,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 20,
           "title": "Habla de arte",
-          "activityPattern": [
-            6,
-            6,
-            3,
-            3,
-            1
-          ],
-          "activities": 19,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 21,
           "title": "Habla de pasatiempos",
-          "activityPattern": [
-            3,
-            3,
-            3,
-            1,
-            1
-          ],
-          "activities": 11,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 22,
           "title": "Indica la fecha",
-          "activityPattern": [
-            6,
-            6,
-            3,
-            3,
-            1
-          ],
-          "activities": 19,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 23,
           "title": "Realiza descripciones",
-          "activityPattern": [
-            6,
-            6,
-            3,
-            3,
-            1
-          ],
-          "activities": 19,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 24,
           "title": "Habla de planes",
-          "activityPattern": [
-            3,
-            3,
-            3,
-            1,
-            1
-          ],
-          "activities": 11,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 25,
           "title": "Usa preposiciones",
-          "activityPattern": [
-            3,
-            3,
-            3,
-            1,
-            1
-          ],
-          "activities": 11,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 26,
           "title": "Indica semejanzas",
-          "activityPattern": [
-            3,
-            3,
-            3,
-            1,
-            1
-          ],
-          "activities": 11,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 27,
           "title": "Describe utensilios",
-          "activityPattern": [
-            4,
-            4,
-            3,
-            2,
-            1
-          ],
-          "activities": 14,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 28,
           "title": "Usa unidades de medida",
-          "activityPattern": [
-            4,
-            4,
-            3,
-            2,
-            1
-          ],
-          "activities": 14,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 29,
           "title": "Habla de negocios",
-          "activityPattern": [
-            5,
-            5,
-            3,
-            2,
-            1
-          ],
-          "activities": 16,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 30,
           "title": "Usa prefijos",
-          "activityPattern": [
-            5,
-            5,
-            3,
-            2,
-            1
-          ],
-          "activities": 16,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         },
         {
           "sectionIndex": 3,
           "unitIndex": 31,
           "title": "Narra historias",
-          "activityPattern": [
-            7,
-            7,
-            3,
-            3,
-            1
-          ],
-          "activities": 21,
+          "activityPattern": [],
+          "activities": 17,
           "estimated": true
         }
       ]

@@ -1,16 +1,16 @@
 {
   "meta": {
-    "key": "gafen66v2",
+    "key": "gafen66v3",
     "courseTitle": "English → Irish",
-    "scrapedAt": "2026-11-29T19:27:35.463Z",
-    "sourceHash": "sha256:c9724e1746ca410d",
+    "scrapedAt": "2026-12-11T03:04:19.002Z",
+    "sourceHash": "sha256:ce1e462e774679c6",
     "fromLang": "English",
     "toLang": "Irish",
     "fromCode": "en",
     "toCode": "ga",
     "level": "CEFR A1",
     "levelShort": "A1",
-    "detailHref": "https://duolingodata.com/dat/gafen66v2.html",
+    "detailHref": "https://duolingodata.com/dat/gafen66v3.html",
     "parserVersion": 4,
     "indexUnitsCount": 66,
     "indexLessonsCount": 1187,
@@ -19,7 +19,7 @@
       30,
       27
     ],
-    "detailHrefHash": "sha256:6c566a57198e4603",
+    "detailHrefHash": "sha256:091a2cbb732d70fc",
     "scrapeWarnings": [
       "Section sizes aligned with current course summary",
       "Per-unit lesson counts estimated from course total"
@@ -276,7 +276,7 @@
         {
           "sectionIndex": 2,
           "unitIndex": 20,
-          "title": "Using the genitive case",
+          "title": "Talk about ownership",
           "activityPattern": [],
           "activities": 18,
           "estimated": true

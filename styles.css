@@ -618,6 +618,16 @@ select:focus {
   color: var(--color-muted);
 }
 
+.meta-warning {
+  margin: 0;
+  padding: 8px 10px;
+  border-left: 3px solid var(--color-warning);
+  border-radius: 0 var(--radius-small) var(--radius-small) 0;
+  background: rgba(137, 226, 25, 0.08);
+  color: var(--color-text);
+  line-height: 1.45;
+}
+
 .course-link {
   display: inline-flex;
   align-items: center;

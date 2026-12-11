@@ -300,7 +300,7 @@ async function validateScrapedData() {
       catch (error) { errors.push(`Invalid detail for ${key}: ${error.message}`); continue; }
       const fail = (message) => errors.push(`${key}: ${message}`);
       if (detail.meta?.key !== key || detail.meta?.detailHref !== course.detailHref ||
-          detail.meta?.parserVersion !== 4 ||
+          detail.meta?.parserVersion !== 5 ||
           detail.meta?.indexUnitsCount !== course.unitsCount ||
           detail.meta?.indexLessonsCount !== course.lessonsCount) fail('stale or mismatched source metadata');
       if (detail.meta?.levelShort && !/^(?:INTRO|[A-C][0-3][+-]?)$/.test(detail.meta.levelShort)) fail('invalid CEFR level');

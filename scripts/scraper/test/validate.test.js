@@ -106,7 +106,7 @@ async function writeSourceUnitMismatchData(dataDir, detailKey = 'rufes71') {
       sourceHash: 'sha256:test',
       detailHref,
       detailHrefHash: 'sha256:test',
-      parserVersion: 4,
+      parserVersion: 5,
       indexUnitsCount: 71,
       indexLessonsCount: 1196,
       scrapeWarnings: ['Per-unit lesson counts estimated from course total'],

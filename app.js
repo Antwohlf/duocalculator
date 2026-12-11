@@ -1110,10 +1110,24 @@ function renderCourseMeta(detail) {
   const updatedHtml = meta.updated 
     ? `<span class="meta-updated">Updated: ${meta.updated}</span>`
     : '';
+
+  const indexedUnits = Number.isFinite(meta.unitsCount) ? meta.unitsCount : null;
+  const detailedUnits = Number.isFinite(totals.units) ? totals.units : null;
+  const countNotice = indexedUnits !== null && detailedUnits !== null && indexedUnits !== detailedUnits
+    ? `<p class="meta-warning" role="note">The source index lists ${indexedUnits} units, while its detail page lists ${detailedUnits}. Planning uses the ${detailedUnits}-unit detail breakdown.</p>`
+    : '';
+  const hasUnavailableTitles = detail.sections.some((section) =>
+    section.units.some((unit) => /details unavailable/i.test(unit.title || '')),
+  );
+  const titleNotice = hasUnavailableTitles
+    ? '<p class="meta-warning" role="note">The source page omits some unit titles. Affected units are marked “details unavailable.”</p>'
+    : '';
   
   dom.courseMeta.innerHTML = `
     <div class="meta-stats">${statsHtml}</div>
     ${updatedHtml}
+    ${countNotice}
+    ${titleNotice}
     ${linkHtml}
   `;
 }

@@ -198,8 +198,12 @@ export function parseCourseDetail(html, meta) {
   let currentUnit = null;
   let awaitingPattern = false;
   const warnings = [];
+  const duplicateCandidates = new Map();
   
-  const unitRegex = /^\s*(\d+)\s+(\d+)\s+(.+)$/;
+  // Some localized pages attach the title directly to the unit number (for
+  // example, "2 17개인 정보 공유하기"). Keep adjacent digits in the index,
+  // while allowing a non-digit title to begin without whitespace.
+  const unitRegex = /^\s*(\d+)\s+(\d+)(?!\d)\s*(.+)$/;
   const unitsWordPattern =
     'units?|unidades?|unidade?s?|unités?|unità|einheiten|lektion(?:en)?|lessons?|leçons?|lektioner|разделы|юнитов|уроков?|занятий|ders|درس|课程|課|レッスン|単元|단원|레슨';
   // Headings can put a localized word between the section number and the unit count,
@@ -282,6 +286,12 @@ export function parseCourseDetail(html, meta) {
         const existing = currentSection.units[duplicateIndex];
         const existingIsCanonical = existing.sourceSectionNumber === currentSection.sectionIndex;
         const incomingIsCanonical = Number(sectionNumber) === currentSection.sectionIndex;
+        if (existingIsCanonical && incomingIsCanonical &&
+            existing.title.trim() !== title.trim()) {
+          const candidates = duplicateCandidates.get(currentSection) || [];
+          candidates.push({ unitIndex, title: title.trim() });
+          duplicateCandidates.set(currentSection, candidates);
+        }
         if (existingIsCanonical || !incomingIsCanonical) {
           currentUnit = null;
           awaitingPattern = false;
@@ -312,6 +322,28 @@ export function parseCourseDetail(html, meta) {
       }
     }
     awaitingPattern = false;
+  }
+
+  // A small number of source pages label the final unit twice with the same
+  // number, but different titles (for example, units 29 and 29 in a 30-unit
+  // section). Recover the final title only when it is the sole duplicate,
+  // every earlier position is present in order, and the declared final slot
+  // is exactly the one missing. This avoids guessing across genuine source gaps.
+  for (const section of sections) {
+    const candidates = duplicateCandidates.get(section) || [];
+    if (candidates.length !== 1 || candidates[0].unitIndex !== section.unitCount - 1) continue;
+    const sourcePositions = [...new Set(section.units.map((unit) => unit.unitIndex))]
+      .sort((a, b) => a - b);
+    if (sourcePositions.length !== section.unitCount - 1 ||
+        sourcePositions.some((position, index) => position !== index + 1)) continue;
+    section.units.push({
+      sectionIndex: section.sectionIndex,
+      unitIndex: section.unitCount,
+      title: candidates[0].title,
+      activityPattern: [],
+      activities: null,
+      sourceSectionNumber: section.sectionIndex,
+    });
   }
 
   // The Math page contains two alternative course layouts. Keep the layout whose

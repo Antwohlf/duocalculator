@@ -20,6 +20,20 @@ const dataDir = args.data;
 const errorThreshold = parseInt(args['error-threshold'], 10);
 const verbose = args.verbose;
 
+// DuolingoData currently reports 71 units for Spanish → Russian, while its
+// detail page exposes 70 titled units across sections of 9, 30, and 31. Keep
+// the internally consistent 70-unit breakdown and report this source conflict
+// instead of blocking every catalog refresh. The expected counts make this a
+// narrow exception; any other mismatch remains a validation error.
+const KNOWN_SOURCE_UNIT_COUNT_MISMATCHES = new Map([
+  ['rufes71', {
+    indexUnits: 71,
+    detailUnits: 70,
+    lessons: 1196,
+    sectionUnitCounts: [9, 30, 31],
+  }],
+]);
+
 async function fileExists(path) {
   try {
     await access(path);
@@ -323,7 +337,22 @@ async function validateScrapedData() {
         }
         if (badPositions) fail(`section ${section.sectionIndex} has invalid unit positions`);
       }
-      if (units !== course.unitsCount || detail.totals?.units !== units || detail.totals?.sections !== detail.sections.length) fail(`unit totals differ from index (${units} vs ${course.unitsCount})`);
+      const knownUnitMismatch = KNOWN_SOURCE_UNIT_COUNT_MISMATCHES.get(key);
+      const matchesKnownSourceMismatch = knownUnitMismatch &&
+        course.unitsCount === knownUnitMismatch.indexUnits &&
+        units === knownUnitMismatch.detailUnits &&
+        detail.totals?.units === knownUnitMismatch.detailUnits &&
+        course.lessonsCount === knownUnitMismatch.lessons &&
+        lessons === knownUnitMismatch.lessons &&
+        detail.totals?.activities === knownUnitMismatch.lessons &&
+        JSON.stringify(detail.sections.map((section) => section.unitCount)) === JSON.stringify(knownUnitMismatch.sectionUnitCounts);
+      if (units !== course.unitsCount || detail.totals?.units !== units || detail.totals?.sections !== detail.sections.length) {
+        if (matchesKnownSourceMismatch) {
+          warnings.push(`${key}: source index lists ${knownUnitMismatch.indexUnits} units, but its detail page lists ${knownUnitMismatch.detailUnits} across sections ${knownUnitMismatch.sectionUnitCounts.join('+')}; accepted known source mismatch`);
+        } else {
+          fail(`unit totals differ from index (${units} vs ${course.unitsCount})`);
+        }
+      }
       if (course.lessonsCount == null) {
         if (detail.totals?.activities !== null) fail('unknown lesson total has numeric total');
       } else if (lessons !== course.lessonsCount || detail.totals?.activities !== lessons) fail(`lesson totals differ from index (${lessons} vs ${course.lessonsCount})`);

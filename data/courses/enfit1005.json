@@ -2,7 +2,7 @@
   "meta": {
     "key": "enfit1005",
     "courseTitle": "Italian → English",
-    "scrapedAt": "2026-12-11T03:04:19.002Z",
+    "scrapedAt": "2026-12-11T03:50:05.081Z",
     "sourceHash": "sha256:6f3815fecd973927",
     "fromLang": "Italian",
     "toLang": "English",
@@ -11,7 +11,7 @@
     "level": "CEFR B2",
     "levelShort": "B2",
     "detailHref": "https://duolingodata.com/dat/enfit1005.html",
-    "parserVersion": 4,
+    "parserVersion": 5,
     "indexUnitsCount": 1005,
     "indexLessonsCount": 8423,
     "sourceSectionCounts": [
@@ -27,7 +27,6 @@
     "detailHrefHash": "sha256:a4073a035fe6fff1",
     "scrapeWarnings": [
       "Section sizes aligned with current course summary",
-      "Section 3 has missing unit details",
       "Per-unit lesson counts estimated from course total"
     ],
     "schemaVersion": "2.0.0"
@@ -619,9 +618,10 @@
         {
           "sectionIndex": 3,
           "unitIndex": 30,
-          "title": "Unit 30 (details unavailable)",
+          "title": "Descrivi una rapina",
           "activityPattern": [],
           "activities": 9,
+          "sourceSectionNumber": 3,
           "estimated": true
         }
       ]

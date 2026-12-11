@@ -2,7 +2,7 @@
   "meta": {
     "key": "itfko1030",
     "courseTitle": "Korean → Italian",
-    "scrapedAt": "2026-12-11T03:04:19.002Z",
+    "scrapedAt": "2026-12-11T03:50:05.081Z",
     "sourceHash": "sha256:a555d5e9e83b3e2d",
     "fromLang": "Korean",
     "toLang": "Italian",
@@ -11,7 +11,7 @@
     "level": "CEFR B2",
     "levelShort": "B2",
     "detailHref": "https://duolingodata.com/dat/itfko1030.html",
-    "parserVersion": 4,
+    "parserVersion": 5,
     "indexUnitsCount": 1030,
     "indexLessonsCount": 8384,
     "sourceSectionCounts": [
@@ -27,7 +27,6 @@
     "detailHrefHash": "sha256:1e793f2c6c6adc99",
     "scrapeWarnings": [
       "Section sizes aligned with current course summary",
-      "Section 2 has missing unit details",
       "Per-unit lesson counts estimated from course total"
     ],
     "schemaVersion": "2.0.0"
@@ -266,7 +265,7 @@
         {
           "sectionIndex": 2,
           "unitIndex": 17,
-          "title": "Unit 17 (details unavailable)",
+          "title": "개인 정보 공유하기",
           "activityPattern": [],
           "activities": 9,
           "estimated": true

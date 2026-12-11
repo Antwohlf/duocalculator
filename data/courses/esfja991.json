@@ -2,7 +2,7 @@
   "meta": {
     "key": "esfja991",
     "courseTitle": "Japanese → Spanish",
-    "scrapedAt": "2026-12-11T03:04:19.002Z",
+    "scrapedAt": "2026-12-11T03:50:05.081Z",
     "sourceHash": "sha256:e22af3ae625dd3ac",
     "fromLang": "Japanese",
     "toLang": "Spanish",
@@ -11,7 +11,7 @@
     "level": "CEFR B2",
     "levelShort": "B2",
     "detailHref": "https://duolingodata.com/dat/esfja991.html",
-    "parserVersion": 4,
+    "parserVersion": 5,
     "indexUnitsCount": 991,
     "indexLessonsCount": 8193,
     "sourceSectionCounts": [
@@ -27,8 +27,6 @@
     "detailHrefHash": "sha256:6e6b90fdef99b614",
     "scrapeWarnings": [
       "Section sizes aligned with current course summary",
-      "Section 1 has missing unit details",
-      "Section 3 has missing unit details",
       "Per-unit lesson counts estimated from course total"
     ],
     "schemaVersion": "2.0.0"
@@ -66,7 +64,7 @@
         {
           "sectionIndex": 1,
           "unitIndex": 3,
-          "title": "Unit 3 (details unavailable)",
+          "title": "「ser de」を使って出身について話す",
           "activityPattern": [],
           "activities": 9,
           "estimated": true
@@ -90,7 +88,7 @@
         {
           "sectionIndex": 1,
           "unitIndex": 6,
-          "title": "Unit 6 (details unavailable)",
+          "title": "「estar」を使って場所を示す",
           "activityPattern": [],
           "activities": 9,
           "estimated": true
@@ -114,7 +112,7 @@
         {
           "sectionIndex": 1,
           "unitIndex": 9,
-          "title": "Unit 9 (details unavailable)",
+          "title": "「hace」を使って天気を描写する",
           "activityPattern": [],
           "activities": 9,
           "estimated": true
@@ -628,7 +626,7 @@
         {
           "sectionIndex": 3,
           "unitIndex": 30,
-          "title": "Unit 30 (details unavailable)",
+          "title": "「por」と「para」の使い方を学ぶ",
           "activityPattern": [],
           "activities": 9,
           "estimated": true

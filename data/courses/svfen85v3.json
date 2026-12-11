@@ -2,7 +2,7 @@
   "meta": {
     "key": "svfen85v3",
     "courseTitle": "English → Swedish",
-    "scrapedAt": "2026-12-11T03:04:19.002Z",
+    "scrapedAt": "2026-12-11T03:50:05.081Z",
     "sourceHash": "sha256:f00d29ec36b63b5f",
     "fromLang": "English",
     "toLang": "Swedish",
@@ -11,7 +11,7 @@
     "level": "CEFR A2",
     "levelShort": "A2",
     "detailHref": "https://duolingodata.com/dat/svfen85v3.html",
-    "parserVersion": 4,
+    "parserVersion": 5,
     "indexUnitsCount": 85,
     "indexLessonsCount": 1666,
     "sourceSectionCounts": [
@@ -23,7 +23,6 @@
     "detailHrefHash": "sha256:937d6bc3e76227b1",
     "scrapeWarnings": [
       "Section sizes aligned with current course summary",
-      "Section 3 has missing unit details",
       "Per-unit lesson counts estimated from course total"
     ],
     "schemaVersion": "2.0.0"
@@ -607,9 +606,10 @@
         {
           "sectionIndex": 3,
           "unitIndex": 30,
-          "title": "Unit 30 (details unavailable)",
+          "title": "Talk about a problem",
           "activityPattern": [],
           "activities": 19,
+          "sourceSectionNumber": 3,
           "estimated": true
         }
       ]
